@@ -1,3 +1,4 @@
+CLAIMS
 {|
 ! Command || Usage || Node
 |-
@@ -64,7 +65,17 @@
 | - || Show claim visuals when right clicking with the investigation tool || griefprevention.claim.visualize-claims;
 |}
 
+FLAGS BASE
+COMMAND	USAGE	FLAGS BASE
+-	Grants players access to ALL flags in claims they own or have permission to modify	griefprevention.claim.manage.flags;
+/cf	Shows claim flags in a list	griefprevention.claim.command.flags.base;
+/cfd	Testing perms as if you were an outsider to your claim	griefprevention.claim.command.flags.debug;
+/cfp	Player specific flag rules	griefprevention.claim.command.flags.player;
+/cfg	Group specific flag rules	griefprevention.claim.command.flags.group;
+/cfr	Reset claim flags to default	griefprevention.claim.command.flags.reset;
 
+
+FLAGS
 {|
 ! Command || Usage || Node
 |-
@@ -80,3 +91,77 @@
 |-
 | /cfr || Reset claim flags to default || griefprevention.claim.command.flags.reset;
 |}
+
+ADMIN
+Command	Usage	Node
+/acb <user> <amount> [<world>]	Adjust's a players acquired/bonus claim blocks. Eg. /acb jobe 10000 creativeworld - will adjust jobe's bonus claim blocks in creativeworld to 10000	griefprevention.admin.command.adjust-claim-blocks;
+/adminclaims	Changes the claims tool (default: golden_shovel) to Admin Claims mode	griefprevention.admin.command.admin-claims;
+/cpg <user> [<permission> <value>]	Ability to modify permissions on entire permissions groups in their current claim	griefprevention.admin.command.claim-permission.group;
+/cpp	Ability to modify permissions on a player in their current claim	griefprevention.admin.command.claim-permission.player;
+/gpdepug	Logs GP plugin debug information to GP's log files	griefprevention.admin.command.debug;
+/deleteclaim	Forces deletion of a single claim, even if you are not the owner	griefprevention.admin.command.delete-claim;
+/deleteallclaims	Forces deletion of all of a single player's claims	griefprevention.admin.command.delete-claims;
+/deletealladminclaims	Forces deletion of all admin claims in a world	griefprevention.admin.command.delete-admin-claims;
+/listadminclaims	Lists all admin claims in a world	griefprevention.admin.command.list-admin-claims;
+/ignoreclaims	Allows the admin to bypass all GriefPrevention flags in any claim owned by any player. It's recommended this permission node is only given to Super Administrators, or Owners.	griefprevention.admin.command.ignore-claims;
+/scb	Update's a player's accrued claim block total	griefprevention.admin.command.set-accrued-claim-blocks;
+/rn	Switches the shovel to "Restore Nature" mode, which restores targeted blocks or areas to their natural state. This ONLY works on Vanilla blocks.	griefprevention.admin.command.restore-nature;
+/rna	Aggressively restore nature, ignoring any players or claims in the target area. Note: This can suffocate players in blocks if the restored blocks appear on top of them.	griefprevention.admin.command.restore-nature-aggressive;
+/rnf	Fills holes and block gaps back to their natural state. E.g. Creeper craters	griefprevention.admin.command.restore-nature-fill;
+/gpreload	Reload's GP Plugin configuration	griefprevention.admin.command.reload;
+/cfp	Ability to set unique flag permissions on an Admin player	griefprevention.admin.claim.set-admin-flags;
+/cf	Use /cf with the 'default' argument in order to change a claim type flag default. Eg. /cf block-break wool[color=lime] false default - will set the default value for breaking lime wool, to false.	griefprevention.admin.claim.manage.flag-defaults;
+/cf	Use /cf with the 'override' argument to override a flag value. This will supercede player set values. This only works whilst standing as an Admin in a BASIC Claim. It will not work for Wilderness claims. Eg. /cf block-break wool[color=lime] false override - will override any preset flag values for breaking lime wool globally, to false. This cannot be changed by non-admin players. Set context from override to undefined or default, to disable an override.	griefprevention.admin.claim.manage.flag-overrides;
+-	Grants the ability to modify the Wilderness claim flags. Wilderness is a global claim and cannot be resized, but it's flags can be changed.	griefprevention.admin.claim.manage.wilderness;
+-	Allows the player to claim more blocks than is defined in the config limit	griefprevention.admin.claim.override-limit;
+-	Eavesdrops on player PMs. Old bukkit feature WIP	griefprevention.admin.eavesdrop;
+-	Eavesdrop on what players write on signs, in case griefers try to avoid chat monitoring by "cleverly" communicating using signs. Old bukkit feature WIP	griefprevention.admin.eavesdrop.signs;
+
+PLAYERS & CHAT
+
+{|
+| COMMAND || USAGE || NODE
+|-
+| /ignore &lt;player&gt; || Ignore a player's chat messages || griefprevention.command.player.ignore;
+|-
+| /unignore &lt;player&gt; || Unignore a player || griefprevention.command.player.unignore;
+|-
+| /ignoredlist &lt;player&gt; || Shows a list of players you have ignored || griefprevention.command.player.list;
+|-
+| /separate  &lt;player1&gt; &lt;player2&gt; || Forces two players to ignore each other without notifying them. || griefprevention.command.player.separate;
+|-
+| /unseperate &lt;player1&gt; &lt;player2&gt; || Unseperates "Seperated" players || griefprevention.command.player.unseparate;
+|-
+| /softmute &lt;player&gt; || Disallows a player sending messages in chat, but allows them to see messages. They will be unaware they have been muted. || griefprevention.command.player.softmute;
+|-
+| /unlockdrops || Old Bukkit feature. WIP || griefprevention.command.player.unlock-drops;
+|-
+| - || Makes a player vulnerable to all PVP, even in PVP flag disabled areas || griefprevention.player.no-pvp-immunity;
+|-
+| - || Player is not ignorable || griefprevention.player.not-ignorable;
+|-
+| - || Player will bypass spam protection || griefprevention.spam-override;
+|}
+
+
+TRUST
+
+{|
+| COMMAND || USAGE || NODE
+|-
+| /accesstrust &lt;player&gt; || Allows another player to access you claim (if you have entry flag as false) || griefprevention.claim.command.trust.access;
+|-
+| /containertrust &lt;player&gt; || Grants access to another player to view containers, such as chests and furnaces, in your claim || griefprevention.claim.command.trust.container;
+|-
+| /trust &lt;player&gt; || Grants full trust to a player in your claim, including access and containers || griefprevention.claim.command.trust.build;
+|-
+| /permissiontrust &lt;player&gt; || Allows a player to share his permission level with others, in your claim || griefprevention.claim.command.trust.permission;
+|-
+| /trustlist || Shows a list of trusted players in your claim || griefprevention.claim.command.trust.list;
+|-
+| /untrust &lt;player&gt; || Untrusts a player || griefprevention.claim.command.trust.remove;
+|-
+| /untrustall || Untrusts a player || griefprevention.claim.command.trust.remove;
+|}
+
+
