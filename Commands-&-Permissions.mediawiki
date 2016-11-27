@@ -66,13 +66,22 @@ CLAIMS
 |}
 
 FLAGS BASE
-COMMAND	USAGE	FLAGS BASE
--	Grants players access to ALL flags in claims they own or have permission to modify	griefprevention.claim.manage.flags;
-/cf	Shows claim flags in a list	griefprevention.claim.command.flags.base;
-/cfd	Testing perms as if you were an outsider to your claim	griefprevention.claim.command.flags.debug;
-/cfp	Player specific flag rules	griefprevention.claim.command.flags.player;
-/cfg	Group specific flag rules	griefprevention.claim.command.flags.group;
-/cfr	Reset claim flags to default	griefprevention.claim.command.flags.reset;
+{|
+| COMMAND || USAGE || FLAGS BASE
+|-
+| - || Grants players access to ALL flags in claims they own or have permission to modify || griefprevention.claim.manage.flags;
+|-
+| /cf || Shows claim flags in a list || griefprevention.claim.command.flags.base;
+|-
+| /cfd || Testing perms as if you were an outsider to your claim || griefprevention.claim.command.flags.debug;
+|-
+| /cfp || Player specific flag rules || griefprevention.claim.command.flags.player;
+|-
+| /cfg || Group specific flag rules || griefprevention.claim.command.flags.group;
+|-
+| /cfr || Reset claim flags to default || griefprevention.claim.command.flags.reset;
+|}
+
 
 
 FLAGS
