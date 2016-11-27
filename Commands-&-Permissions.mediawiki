@@ -1,0 +1,65 @@
+{|
+! Command || Usage || Node
+|-
+| /abandonclaim || Stand in the claim you want to abandon then type /abandonclaim to abandon it || griefprevention.claim.command.abandon;
+|-
+| /abandonallclaims || Abandons all your basic claims, whether you're stood in a claim or not || griefprevention.claim.command.abandon-all;
+|-
+| /abandontoplevelclaim || Abandons a top level claim, if the claim has subdivisions || griefprevention.claim.command.abandon-top-level;
+|-
+| /cuboidclaims || Toggles the view from 2D glowstone set into the ground, to 3D cuboid edges that maps out your claim area || griefprevention.claim.command.cuboid;
+|-
+| /claimslist || Lists your claims || griefprevention.claim.command.list;
+|-
+| /basicclaims || Switches your shovel to basic claims mode. Basic claims are the default type of claim, and the claim most players will use || griefprevention.claim.command.basic-mode;
+|-
+| /claimbook || Spawns a help guide for land claiming - Old bukkit feature WIP || griefprevention.claim.command.give-book;
+|-
+| /givepet &lt;player&gt; or /givepet cancel || Gives a tamed pet to another player || griefprevention.claim.command.give-pet;
+|-
+| /claiminfo || Adds display for info on claims you don't own || griefprevention.claim.command.info.others;
+|-
+| /claiminfo || Displays info on your claim you are stood in || griefprevention.claim.command.info.base;
+|-
+| /claiminfo || Teleport to other people's claims || griefprevention.claim.command.info.teleport.others;
+|-
+| /claiminfo || Teleport to a claim you own || griefprevention.claim.command.info.teleport.base;
+|-
+| /claimname &lt;name&gt; || The name of your claim || griefprevention.claim.command.set-name;
+|-
+| /claimfarewell &lt;message&gt; || The farewell message when people leave your claim || griefprevention.claim.command.set-farewell;
+|-
+| /claimgreeting &lt;message&gt; || The message greeting players who enter || griefprevention.claim.command.set-greeting;
+|-
+| /subdivideclaims || Switches your shovel to Subdivide mode to subdivide your claim into smaller, assignable segments. || griefprevention.claim.command.subdivide;
+|-
+| /transferclaim &lt;player&gt; || Transfer your claim to another player || griefprevention.claim.command.transfer;
+|-
+| /buyclaim &lt;amount&gt; || Buy claim blocks. If an economy plugin is enabled. || griefprevention.claim.command.buy-blocks;
+|-
+| /sellclaim &lt;amount&gt; || Sell claim blocks. If an economy plugin is enabled. || griefprevention.claim.command.sell-blocks;
+|-
+| /cf || Lists all flags in the claim you are stood in || griefprevention.claim.command.list-flags;
+|-
+| /banitem || Current item in hand || griefprevention.claim.command.ban-item;
+|-
+| /unbanitem || Current item in hand || griefprevention.claim.command.unban-item;
+|-
+| /pvp || Toggles PVP in the claim you are stood in, including Wilderness for Admins || griefprevention.claim.command.pvp;
+|-
+| /siege || Toggles Siege mode in the claim you are stood in || griefprevention.claim.command.siege;
+|-
+| /inherit || Stand in a subdivision to allow it to inherit the same flag settings as the parent claim || griefprevention.claim.command.inherit;
+|-
+| - || Manually create claims with the claims tool (DEFAULT: minecraft:golden_shovel) || griefprevention.claim.create;
+|-
+| - || Basic claims in cuboid mode || griefprevention.claim.cuboid.basic;
+|-
+| - || Subdivided claims in cuboid mode || griefprevention.claim.cuboid.subdivision;
+|-
+| /claimslist &lt;player&gt; || View other players' claims || griefprevention.claim.list-other;
+|-
+| - || Claim is immune to siege || griefprevention.claim.siege.immune;
+|-
+| - || Show claim visuals when right clicking with the investigation tool || griefprevention.claim.visualize-claims;
+|}
