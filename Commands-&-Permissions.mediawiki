@@ -85,20 +85,73 @@ FLAGS BASE
 
 FLAGS
 {|
-! Command || Usage || Node
+| COMMAND || USAGE || NODE
 |-
-|  || Grants players access to ALL flags in claims they own or have permission to modify || griefprevention.claim.manage.flags;
+| - || Break blocks || griefprevention.claim.flag.block-break;
 |-
-| /cf || Shows claim flags in a list || griefprevention.claim.command.flags.base;
+| - || Place blocks || griefprevention.claim.flag.block-place;
 |-
-| /cfd || Testing perms as if you were an outsider to your claim || griefprevention.claim.command.flags.debug;
+| - || Execute a command || griefprevention.claim.flag.command-execute;
 |-
-| /cfp &lt;player&gt; [&lt;flag&gt; &lt;target&gt; &lt;value&gt; [&lt;context&gt;]] || Perms based player specific flag rules. E.g. /cfp playername item-drop wool[color=red] false - will stop playername dropping red wool in any claim. Overrides claim or config flags. || griefprevention.claim.command.flags.player;
+| - || Determines if a player can execute a command during a PVP encounter/in a PVP zone. E.g. So players can't TP you away from them! || griefprevention.claim.flag.command-execute-pvp;
 |-
-| /cfg &lt;group&gt; [&lt;flag&gt; &lt;target&gt; &lt;value&gt; [&lt;context&gt;]] || Perms based group specific flag rules. E.g  /cfg permsgroup item-drop any false - will stop permsgroup dropping any items in any claim. Overrides claim or config flags. || griefprevention.claim.command.flags.group;
+| - || Can players enter your claim? || griefprevention.claim.flag.enter-claim;
 |-
-| /cfr || Reset claim flags to default || griefprevention.claim.command.flags.reset;
+| - || Can players walk into crops and other objects like webs or cacti? || griefprevention.claim.flag.collide-block;
+|-
+| - || Can players walk into animals, mobs, tamed pets or other entities? || griefprevention.claim.flag.collide-entity;
+|-
+| - || Can players take damage from entities like mobs in your claim? || griefprevention.claim.flag.entity-damage;
+|-
+| - || Are entity explosions allowed, such as those by creepers? || griefprevention.claim.flag.explosion;
+|-
+| - || Can players ride your horses, pigs, or other rideable entities? || griefprevention.claim.flag.entity-riding;
+|-
+| - || Can players spawn entities? || griefprevention.claim.flag.entity-spawn;
+|-
+| - || Can players use teleporters, such as those in some Forge mods? || griefprevention.claim.flag.entity-teleport-from;
+|-
+| - || Can players teleport to other teleporters in your claim? || griefprevention.claim.flag.entity-teleport-to;
+|-
+| - || Can players leave your claim once they've entered? || griefprevention.claim.flag.exit-claim;
+|-
+| - || Can your claim take explosion damage? || griefprevention.claim.flag.explosion;
+|-
+| - || Can explosions occur in your claim, but not cause damage? || griefprevention.claim.flag.explosion-surface;
+|-
+| - || Can fire spread? || griefprevention.claim.flag.fire-spread;
+|-
+| - || Allows players the permission to modify their claim flags || griefprevention.claim.flag;
+|-
+| - || Can liquids flow, such as water or lava? || griefprevention.claim.flag.liquid-flow;
+|-
+| - || Can you interact with a block using left click? || griefprevention.claim.flag.interact-block-primary;
+|-
+| - || Can you interact with a block using right click, such as levers and buttons? || griefprevention.claim.flag.interact-block-secondary;
+|-
+| - || Can players interact with an entity with left click? || griefprevention.claim.flag.interact-entity-primary;
+|-
+| - || Can players interact with an entity using right click, such as milk from cows? || griefprevention.claim.flag.interact-entity-secondary;
+|-
+| - || Can players interact with inventories, such as furnaces, chests, and mod machines that can hold items? || griefprevention.claim.flag.interact-inventory;
+|-
+| - || Can players drop items? || griefprevention.claim.flag.item-drop;
+|-
+| - || Can players pickup items? || griefprevention.claim.flag.item-pickup;
+|-
+| - || Can items spawn, such as player spawned items, or crop drops? || griefprevention.claim.flag.item-spawn;
+|-
+| - || Can players use items, such as potions? || griefprevention.claim.flag.item-use;
+|-
+| - || Can players use your portals? || griefprevention.claim.flag.portal-use;
+|-
+| - || Can players hit blocks with snowballs, arrows, pokeballs or other projectiles? || griefprevention.claim.flag.projectile-impact-block;
+|-
+| - || Can players hit entities with snowballs, arrows, pokeballs or other projectiles? (You are an entity, so are animals and mobs) || griefprevention.claim.flag.projectile-impact-entity;
+|-
+| - || Toggle whether PVP is allowed in your claim || griefprevention.claim.flag.pvp;
 |}
+
 
 ADMIN
 {|
