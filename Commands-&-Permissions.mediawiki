@@ -63,3 +63,20 @@
 |-
 | - || Show claim visuals when right clicking with the investigation tool || griefprevention.claim.visualize-claims;
 |}
+
+
+{|
+! Command || Usage || Node
+|-
+|  || Grants players access to ALL flags in claims they own or have permission to modify || griefprevention.claim.manage.flags;
+|-
+| /cf || Shows claim flags in a list || griefprevention.claim.command.flags.base;
+|-
+| /cfd || Testing perms as if you were an outsider to your claim || griefprevention.claim.command.flags.debug;
+|-
+| /cfp &lt;player&gt; [&lt;flag&gt; &lt;target&gt; &lt;value&gt; [&lt;context&gt;]] || Perms based player specific flag rules. E.g. /cfp playername item-drop wool[color=red] false - will stop playername dropping red wool in any claim. Overrides claim or config flags. || griefprevention.claim.command.flags.player;
+|-
+| /cfg &lt;group&gt; [&lt;flag&gt; &lt;target&gt; &lt;value&gt; [&lt;context&gt;]] || Perms based group specific flag rules. E.g  /cfg permsgroup item-drop any false - will stop permsgroup dropping any items in any claim. Overrides claim or config flags. || griefprevention.claim.command.flags.group;
+|-
+| /cfr || Reset claim flags to default || griefprevention.claim.command.flags.reset;
+|}
