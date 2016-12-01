@@ -18,6 +18,8 @@
 
 **Usage:** `/claimflag <flag> [<source>] <target> <value> [context]` or `/cf` to view list of current flag settings
 
+***
+
 **Examples:**
 
 | Example                                                                   | Command                                                                  |
