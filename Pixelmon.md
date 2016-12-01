@@ -1,4 +1,4 @@
-## Admin claim configuration
+## Claim configuration
 ### Allow players to toss pokeballs and spawn their pixelmon
 Stand in claim and enter following commands
 
