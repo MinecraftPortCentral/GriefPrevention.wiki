@@ -1,19 +1,17 @@
-# Claimflag 
-### This command is designed to control flags at the claim level which affects any player attempting to perform an action in your claim.
-
+# Claim Flags
+######  The `claimflag` command is designed to control flags at the claim level which affects any player attempting to perform an action in your claim.
+---
 **Command:** `/claimflag <flag> [<source>] <target> <value> [context]`
 
 **Arguments:**
 
-**Flag:** The base flag to use for the permission. Ex. 'block-break'
-
-**Source:** Represents the root source catalog id that caused the event to occur. This argument is optional.
-
-**Target:** Represents the catalog id of the block, entity, or item. So for example, minecraft:creeper for the entity id of a creeper. If using a block id, you can use meta value such as 'wool.1' which would affect orange wool. If you want any target then specify the word 'any' as the target.
-
-**Value:** The tristate value. Supports true, false, undefined, default, 0, -1.
-
-**Context:** Optional argument that accepts 'default' which is used for changing the default flag value on the type of claim you are in, or 'override' which all claims(except wilderness) will check first.
+| Argument | Description                                                                                                                                                                                                                                                                               |
+|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Flag     | The base flag to use for the permission. Ex. 'block-break'                                                                                                                                                                                                                                |
+| Source   | Represents the root source catalog id that caused the event to occur. This argument is optional.                                                                                                                                                                                          |
+| Target   | Represents the catalog id of the block, entity, or item. So for example, minecraft:creeper for the entity id of a creeper. If using a block id, you can use meta value such as 'wool.1' which would affect orange wool. If you want any target then specify the word 'any' as the target. |
+| Value    | The tristate value. Supports true, false, undefined, default, 0, -1.                                                                                                                                                                                                                      |
+| Context  | Optional argument that accepts 'default' which is used for changing the default flag value on the type of claim you are in, or 'override' which all claims(except wilderness) will check first.                                                                                           |
 
 **Alias:** `/cf`
 
