@@ -4,7 +4,7 @@ Stand in claim and enter following commands
 
 * ```/cf projectile-impact-block pixelmon any true override```
 
-This flag allows pixelmon projectiles to collide with any block. Without this flag, pokeballs will pass through blocks.
+This flag allows pixelmon projectiles to collide with any block. Without this flag, pokeballs will pass through blocks. The override argument at end forces this flag to be used in all claims of the type you are in. So if you are standing in an admin claim, all admin claims will have this applied.
 
 * ```/cf entity-spawn pixelmon true override```
 
