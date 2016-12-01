@@ -8,3 +8,10 @@
 | basicclaims | ```griefprevention.claim.command.basic-mode``` | Switches the shovel to basic-claim mode
 | /claimbook | ```griefprevention.claim.command.give-book``` | Gives the player a manual about claiming land
 | /givepet | ```griefprevention.claim.command.give-pet``` | Allows a player to switch ownership of a vanilla entity
+
+# Admin commands and permissions
+
+| Command                  | Permission                                            | Description
+| -------------------------| ------------------------------------------------------|------------
+| /acb           | ```griefprevention.admin.command.adjust-claim-blocks```           | Adjust a player's acquired claim blocks
+
