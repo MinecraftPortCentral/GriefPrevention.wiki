@@ -16,4 +16,13 @@
 
 **Permission:** `griefprevention.claim.command.flags.base`
 
-**Usage:** `/cf block-break wool.1 true` or `/cf` to view list of current flag settings
+**Usage:** `/claimflag <flag> [<source>] <target> <value> [context]` or `/cf` to view list of current flag settings
+
+**Examples:**
+
+| Example                                                                   | Command                                                                  |
+|---------------------------------------------------------------------------|--------------------------------------------------------------------------|
+| Allow all players to right click on signs inside of claim. (Shop plugin?) | `/cf interact-block-secondary minecraft:player minecraft:wall_sign true` |
+| Allow players to break Orange wool inside of a claim.                     | `/cf block-break minecraft:player minecraft:wool.1 true`                 |
+| Allow ComputerCraft Turtles to place blocks inside of a claim.            | `/cf block-place TurtlePlayer any true`                                  |
+| Allow ComputerCraft Turtles to break wheat inside of a claim.             | `/cf block-break TurtlePlayer minecraft:wheat true                       |
