@@ -25,4 +25,4 @@
 | Allow all players to right click on signs inside of claim. (Shop plugin?) | `/cf interact-block-secondary minecraft:player minecraft:wall_sign true` |
 | Allow players to break Orange wool inside of a claim.                     | `/cf block-break minecraft:player minecraft:wool.1 true`                 |
 | Allow ComputerCraft Turtles to place blocks inside of a claim.            | `/cf block-place TurtlePlayer any true`                                  |
-| Allow ComputerCraft Turtles to break wheat inside of a claim.             | `/cf block-break TurtlePlayer minecraft:wheat true                       |
+| Allow ComputerCraft Turtles to break wheat inside of a claim.             | `/cf block-break TurtlePlayer minecraft:wheat true`                       |
