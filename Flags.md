@@ -15,8 +15,8 @@
 
 **Context:** Optional argument that accepts 'default' which is used for changing the default flag value on the type of claim you are in, or 'override' which all claims(except wilderness) will check first.
 
-**Alias:** /cf
+**Alias:** `/cf`
 
-**Permission:** griefprevention.claim.command.flags.base
+**Permission:** `griefprevention.claim.command.flags.base`
 
-**Usage:** /cf block-break wool.1 true or /cf to view list of current flag settings
+**Usage:** `/cf block-break wool.1 true` or `/cf` to view list of current flag settings
