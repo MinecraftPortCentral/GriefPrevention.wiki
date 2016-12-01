@@ -6,5 +6,5 @@
 | /claimlist | ```griefprevention.claim.command.list``` | Lists information about a player's claim blocks and claims.
 | /claimlist | ```griefprevention.claim.command.list-other``` | 
 | basicclaims | ```griefprevention.claim.command.basic-mode``` | Switches the shovel to basic-claim mode
-| /claimbook | ```griefprevention.claim.command.give-book``` | Gives the player a manaul about claiming land
+| /claimbook | ```griefprevention.claim.command.give-book``` | Gives the player a manual about claiming land
 | /givepet | ```griefprevention.claim.command.give-pet``` | Allows a player to switch ownership of a vanilla entity
