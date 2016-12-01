@@ -18,8 +18,7 @@
 
 | Command                  | Permission                                            | Description
 | -------------------------| ------------------------------------------------------|------------
-| /acb           | ```griefprevention.admin.command.adjust-claim-blocks```           | Adjust a player's acquired claim 
-blocks
+| /acb           | ```griefprevention.admin.command.adjust-claim-blocks``` | Adjust a player's acquired claim blocks
 | /adminclaims   | ```griefprevention.admin.command.admin-claims``` | Switches the shovel tool to administrative claims mode
 | /adminclaimlist | ```griefprevention.admin.command.list-admin-claims``` | List all administrative claims
 | /deleteclaim | ```griefprevention.admin.command.delete-claim``` | Deletes the claim you're standing in, even if it's not your claim
