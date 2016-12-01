@@ -1,7 +1,7 @@
 # Claimflag 
 ### This command is designed to control flags at the claim level which affects any player attempting to perform an action in your claim.
 
-**Command:** `/claimflag <flag> <target> <value> [context]`
+**Command:** `/claimflag <flag> <target> <value> [subject|context]`
 
 **Arguments:**
 
