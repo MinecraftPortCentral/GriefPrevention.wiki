@@ -12,6 +12,7 @@
 **Value:** The tristate value. Supports true, false, undefined, default, 0, -1.
 
 **Context:** Optional argument that accepts a source id (entity, block, or item), 'default' which is used for changing the default flag value on the type of claim you are in, or 'override' which all claims(except wilderness) will check first.
+
 **Alias:** /cf
 
 **Permission:** griefprevention.claim.command.flags.base
