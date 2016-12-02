@@ -21,10 +21,13 @@
 ***
 
 **Examples:**
+These examples will show specific usage with claim flags to give you better ideas on what they can be used for.
 
 | Example                                                                   | Command                                                                  |
 |---------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Allow all players to right click on signs inside of claim. (Shop plugin?) | `/cf interact-block-secondary minecraft:player minecraft:wall_sign true` |
 | Allow players to break Orange wool inside of a claim.                     | `/cf block-break minecraft:player minecraft:wool.1 true`                 |
 | Allow ComputerCraft Turtles to place blocks inside of a claim.            | `/cf block-place TurtlePlayer any true`                                  |
-| Allow ComputerCraft Turtles to break wheat inside of a claim.             | `/cf block-break TurtlePlayer minecraft:wheat true`                       |
+| Allow ComputerCraft Turtles to break wheat inside of a claim.             | `/cf block-break TurtlePlayer minecraft:wheat true`                      |
+| Allow Pixelmon projectiles to collide with any block in the world.  (Override) | `/cf projectile-impact-block pixelmon any true override`            |
+| Allow Pixelmon to spawn in any claims in the world. (Override)            | `/cf entity-spawn pixelmon true override`                                |
