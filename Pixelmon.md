@@ -8,7 +8,7 @@ This flag allows pixelmon projectiles to collide with any block. Without this fl
 
 * ```/cf projectile-impact-entity pixelmon any true override```
 
-This flags allows pixelmon projectiles to collide with any entity. Without that flag, pokeballs will pass through entities like pixelmon and trainer npcs.
+This flag allows pixelmon projectiles to collide with any entity. Without that flag, pokeballs will pass through entities like pixelmon and trainer npcs.
 
 * ```/cf entity-spawn pixelmon true override```
 
