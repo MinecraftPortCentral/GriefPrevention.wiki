@@ -1,4 +1,4 @@
-## IMPORTANT: If you are updating to latest GP and are running a linux server you will notice GP generates a new folder in ./config called "griefprevention" instead of using the old "GriefPrevention" folder. Simply rename or copy your data to the new folder and everything should work fine.
+## IMPORTANT: If you are updating to latest GP and are running a linux server you will notice GP generates a new folder in ./config called "griefprevention" instead of using the old "GriefPrevention" folder. Simply rename or copy your data to the "griefprevention" and everything should work fine.
 
 # [GriefPrevention](https://forums.spongepowered.org/t/griefprevention-official-thread-1-8-9-1-10-2/1123)
 For SpongePowered servers. Based on, but different from the Bukkit version of the same name.
