@@ -1,7 +1,7 @@
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------
 ```griefprevention.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned.
-```griefprevention.blocks-acrrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 10 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
+```griefprevention.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 10 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
 ```griefprevention.create-claim-limit```         |   0           | Maximum number of claims per player. (0 = unlimited)
 ```griefprevention.initial-claim-blocks```       |   100         | The number of claim blocks a new player starts with.
 ```griefprevention.max-accrued-claim-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks.
