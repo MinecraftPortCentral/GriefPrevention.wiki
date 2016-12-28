@@ -27,9 +27,9 @@ Flags allow for very specific control of actions by Players or Groups both insid
 - **interact-inventory** - Use to manage interaction with inventories
 - **interact-item-primary** - Use to manage left-click interaction with items
 - **interact-item-secondary** - Use to manage right-click interaction with items
-- **item-drop** - Use to manage dropping items
+- **item-drop** - Use to manage Players dropping items
 - **item-pickup** - Use to manage picking up dropped items
-- **item-spawn** -
+- **item-spawn** - Use to manage spawning of items from blocks or items in the world
 - **item-use** - Use to manage use of items
 - **liquid-flow** - Use to manage liquid flow
 - **portal-use** - Use to manage use portals
@@ -41,10 +41,10 @@ Flags allow for very specific control of actions by Players or Groups both insid
 
 Flags can be applied to Players, Groups with or without a specific claim context. The can also be applied to claims directly.
 
-| Target | Command |
+| Target | Command - Arguments: `<mandatory> [optional]` |
 | ------ | ------- |
 | Player (Global) | Add the following permission to the player:<br />`griefprevention.claim.flag.<flag>` |
-| Player (Claim) | `/cfp <flag> [true|false|undefined]` |
+| Player (Claim) | `/cfp  <flag> [source] <target> <false|undefined|true>` |
 | Group (Global) | Add the following permission to the group:<br />`griefprevention.claim.flag.<flag>` |
-| Group (Claim) | `/cfg <flag> [true|false|undefined]` |
-| Claim | `/cf <flag> [true|false|undefined]` |
+| Group (Claim) | `/cfg <flag> [source] <target> <false|undefined|true>` |
+| Claim | `/cf <flag> [source] <target> <false|undefined|true>` |
