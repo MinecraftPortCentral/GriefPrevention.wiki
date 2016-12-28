@@ -41,10 +41,23 @@ Flags allow for very specific control of actions by Players or Groups both insid
 
 Flags can be applied to Players, Groups with or without a specific claim context. The can also be applied to claims directly.
 
-| Target | Command - Arguments: `<mandatory> [optional]` |
+### Commands
+
+| Target | Command |
 | ------ | ------- |
 | Player (Global) | Add the following permission to the player:<br />`griefprevention.claim.flag.<flag>` |
-| Player (Claim) | `/cfp  <flag> [source] <target> <false|undefined|true>` |
+| Player (Claim) | `/cfp  <flag> [source] <target> <value>` |
 | Group (Global) | Add the following permission to the group:<br />`griefprevention.claim.flag.<flag>` |
-| Group (Claim) | `/cfg <flag> [source] <target> <false|undefined|true>` |
-| Claim | `/cf <flag> [source] <target> <false|undefined|true>` |
+| Group (Claim) | `/cfg <flag> [source] <target> <value>` |
+| Claim | `/cf <flag> [source] <target> <value>` |
+
+### Command Arguments
+
+`<mandatory> [optional]`
+
+| Arguments | Description |
+| --------- | ----------- |
+| `<flag>` | The action or event to manage [`flag`](#available-flags) |
+| `[source]` | What triggers the flag ie. `minecraft:player` |
+| `<target>` | What is to be affected by the action ie. `minecraft:dirt` |
+| `<value>` | Whether to allow, deny or remove the flag `false|undefined|true` |
