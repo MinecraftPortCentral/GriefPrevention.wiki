@@ -11,6 +11,8 @@
 ## Hey, my players don't have permission to claim land! How do I fix?
 
 After install GriefPrevention correctly, you need to give your players permission to claim land, they aren't given by default. The 2 needed permissions to claim land are `griefprevention.claim.command` and `griefprevention.claim.create`. In LuckPerms, you can easily do it by running the command 
+
     **/lp group <your default group one, use **`default` **if you dont have one> permission set griefprevention.claim.command** and
+
     **/lp group <your default group one, use **`default` **if you dont have one> permission set griefprevention.claim.create**.
 
