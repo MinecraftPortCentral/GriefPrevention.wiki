@@ -58,6 +58,6 @@ Flags can be applied to Players, Groups with or without a specific claim context
 | Arguments | Description |
 | --------- | ----------- |
 | `<flag>` | The action or event to manage [`flag`](#available-flags) |
-| `[source]` | What triggers the flag ie. `minecraft:player` |
+| `[source]` | What triggers the flag ie. `minecraft:player, these can be skipped if no source will be used |
 | `<target>` | What is to be affected by the action ie. `minecraft:dirt` |
-| `<value>` | Whether to allow, deny or remove the flag `false|undefined|true` |
+| `<value>` | Whether to allow, deny or remove the flag `false|undefined|true`, instead of `undefined` you can `0` |
