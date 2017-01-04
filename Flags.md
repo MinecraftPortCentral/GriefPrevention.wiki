@@ -1,5 +1,6 @@
 # Flags
 Flags allow for very specific control of actions by Players or Groups both inside and outside of claims.
+Default Flags can be overridden or per claim specific Flags can be used.
 
 ## Available Flags
 All Info provided inside () will be one of the examples.
