@@ -15,7 +15,7 @@ All Info provided inside () will be one of the examples.
 - **collide-block** - Use to manage collisions with blocks (Colliding with Bricks)
 - **collide-entity** - Use to manage collisions with entities (Colliding with a Pixelmon)
 - **entity-damage** - Use to manage damage taken by entities (A Zombie hurting Random Player)
-- **entity-damage** - Use to manage fall damage taken by entities (A player falling 10 blocks and hitting the ground)
+- **entity-fall** - Use to manage fall damage taken by entities (A player falling 10 blocks and hitting the ground)
 - **entity-riding** - Use to manage riding of entities (Riding Horses,Pixelmon,Boats,etc)
 - **entity-spawn** - Use to manage entity spawning (Being able to use spawn eggs or Chicken eggs)
 - **entity-teleport-from** - Use to manage entity teleporting from claim (An Enderman teleporting from inside the claim)
