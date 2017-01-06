@@ -15,6 +15,7 @@ All Info provided inside () will be one of the examples.
 - **collide-block** - Use to manage collisions with blocks (Colliding with Bricks)
 - **collide-entity** - Use to manage collisions with entities (Colliding with a Pixelmon)
 - **entity-damage** - Use to manage damage taken by entities (A Zombie hurting Random Player)
+- **entity-damage** - Use to manage fall damage taken by entities (A player falling 10 blocks and hitting the ground)
 - **entity-riding** - Use to manage riding of entities (Riding Horses,Pixelmon,Boats,etc)
 - **entity-spawn** - Use to manage entity spawning (Being able to use spawn eggs or Chicken eggs)
 - **entity-teleport-from** - Use to manage entity teleporting from claim (An Enderman teleporting from inside the claim)
@@ -38,7 +39,6 @@ All Info provided inside () will be one of the examples.
 - **portal-use** - Use to manage use portals (Control the use of Nether portals)
 - **projectile-impact-block** - Use to manage a projectile hitting a block (When an arrow hits a dirt block)
 - **projectile-impact-entity** - Use to manage a projectile hitting a entity (When an arrow hits a Pixelmon|Mobs)
-- **pvp** - Used to manage PvP (Random Player A hitting Random Player B)
 
 ## Usage
 
@@ -48,9 +48,9 @@ Flags can be applied to Players, Groups with or without a specific claim context
 
 | Target | Command |
 | ------ | ------- |
-| Player (Global) | Add the following permission to the player:<br />`griefprevention.claim.flag.<flag>` |
+| Player (Global) | Add the following permission to the player:<br />`griefprevention.flag.<flag>` |
 | Player (Claim) | `/cfp  <flag> [source] <target> <value>` |
-| Group (Global) | Add the following permission to the group:<br />`griefprevention.claim.flag.<flag>` |
+| Group (Global) | Add the following permission to the group:<br />`griefprevention.flag.<flag>` |
 | Group (Claim) | `/cfg <flag> [source] <target> <value>` |
 | Claim | `/cf <flag> [source] <target> <value>` |
 
