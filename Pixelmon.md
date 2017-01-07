@@ -1,3 +1,5 @@
+### IMPORTANT: Make sure you are using the latest build of LuckPerms or these instructions will not work. PEX and PM currently do not handle the default user transient priority which causes issues with GP.
+
 ## Claim configuration
 #### Allow players to toss pokeballs and spawn their pixelmon
 Stand in claim and enter following commands
