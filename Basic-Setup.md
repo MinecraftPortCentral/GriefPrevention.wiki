@@ -2,7 +2,7 @@
 
 ## Getting Started:
 
-1. First, you need a ready Permissions plugin. We recommend [LuckPerms](https://ci.lucko.me/job/LuckPerms/), but GriefPrevention also works with [PermissionsEX](https://ci.yawk.at/view/PermissionsEx/job/PermissionsEx/142/artifact/PermissionsEx-Sponge.jar). Drop **one** of those in your mods folder and set it up.
+1. First, you need a ready Permissions plugin. We recommend [LuckPerms](https://ci.lucko.me/job/LuckPerms/), but GriefPrevention also works with [PermissionsEX](https://ci.yawk.at/view/PermissionsEx/job/PermissionsEx/146/artifact/PermissionsEx-Sponge.jar). Drop **one** of those in your mods folder and set it up.
 
 2. Now, you need the GriefPrevention jar. You can download it from the official downloads page, [here](files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/). Be sure to choose your minecraft version, and keep it always updated! Download and drop it into your mods folder.
 
