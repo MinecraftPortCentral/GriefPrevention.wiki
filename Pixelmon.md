@@ -1,6 +1,6 @@
-## IMPORTANT: Make sure you are using the latest build of LuckPerms which can be found here
-https://ci.lucko.me/job/LuckPerms/
-or these instructions will not work. PEX and PM currently do not handle the default user transient priority which causes issues with GP. Instructions on how to migrate to LP can be found here https://github.com/lucko/LuckPerms/wiki/Migration
+# IMPORTANT: Make sure you are using the latest build of LuckPerms which can be found 
+here https://ci.lucko.me/job/LuckPerms/
+These instructions will not work otherwise. PEX and PM currently do not handle the default user transient priority which causes issues with GP. Instructions on how to migrate to LP can be found here https://github.com/lucko/LuckPerms/wiki/Migration
 
 ## Claim configuration
 #### Allow players to toss pokeballs and spawn their pixelmon
