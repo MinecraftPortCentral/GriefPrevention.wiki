@@ -2,7 +2,7 @@
 #### Allow players to toss pokeballs and spawn their pixelmon
 Stand in claim and enter following commands
 
-* ```/cf projectile-impact-block pixlemon:occupiedpokeball minecraft:any true override```
+* ```/cf projectile-impact-block pixelmon:occupiedpokeball minecraft:any true override```
 
 This flag allows pixelmon pokeballs to collide with any minecraft block. Without this flag, pokeballs will pass through blocks. The override argument at end forces this flag to be used in all claims of the type you are in. So if you are standing in an admin claim, all admin claims will have this applied.
 
