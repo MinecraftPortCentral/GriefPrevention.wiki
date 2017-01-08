@@ -2,13 +2,17 @@
 # GriefPrevention
 
 * [**Home**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/)
-* [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
 
+### Basics
+* [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
 * [**Claim Management**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
+
+### Advanced Usage
 * [**Commands & Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
 
+### Modspecifics
 * [**Pixelmon**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Pixelmon)
 
 
