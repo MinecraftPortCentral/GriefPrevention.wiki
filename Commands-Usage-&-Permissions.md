@@ -1,4 +1,6 @@
-This applies to version from 207 or higher. This page only covers permissions for commands, to see all current permission go [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java).
+⚠️ This wiki page is for version 2.3.0.207 or newer, for 1.8.9 permissions check [this page](https://github.com/MinecraftPortCentral/GriefPrevention/blob/1.8.9/src/me/ryanhamshire/griefprevention/GPPermissions.java#L25). ⚠️ 
+
+This page only covers permissions for commands, to see all current permission go [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java).
 
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
