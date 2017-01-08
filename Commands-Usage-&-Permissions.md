@@ -233,121 +233,230 @@ Initiates a siege versus another player
 
 ___
 #### `/claimflagdebug`
+**Permission**: griefprevention.user.claim.command.flag.debug  
+**Aliases**: `cfd`
+
+Toggles claim flag debug mode
 
 ___
 #### `/claimflag [<flag> <source> <target> <value> [context] | <target> <value> [context]]`
+**Permission**: griefprevention.user.claim.command.flag.base  
+**Aliases**: `cf`
+
+Gets/Sets claim flags in the claim you are standing in.
 
 ___
 #### `/claimflaggroup <group> <flag> <source> <target> <value> | <target> <value>`
+**Permission**: griefprevention.user.claim.command.flag.group  
+**Aliases**: `cfg`
+
+Gets/Sets flag permission for a group in claim you are standing in.
 
 ___
 #### `/claimflagplayer <player> <flag> <source> <target> <value> | <target> <value>`
+**Permission**: griefprevention.user.claim.command.flag.player  
+**Aliases**: `cfp`
+
+Adds flag permission to player.
 
 ___
 #### `/claimflagreset`
+**Permission**: griefprevention.user.claim.command.flag.reset  
+**Aliases**: `cfr`
+
+Resets a claim to flag defaults.
 
 
 ### Admin
 
 ___
 #### `/adjustbonusclaimblocks <player> <amount> [world]`
+**Permission**: griefprevention.admin.claim.command.adjust-claim-blocks  
+**Aliases**: `acb`
+
+Adds or subtracts bonus claim blocks for a player
 
 ___
 #### `/setaccruedclaimblocks <player> <amount> [<world>]`
+**Permission**: griefprevention.admin.command.set-accrued-claim-blocks  
+**Aliases**: `scb`
+
+Updates a player's accrued claim block total.
 
 ___
 #### `/adminclaims`
+**Permission**: griefprevention.admin.claim.command.admin-mode  
+**Aliases**: `ac`
+
+Switches the shovel tool to administrative claims mode
 
 ___
 #### `/adminclaimlist [world]`
+**Permission**: griefprevention.admin.claim.command.list.admin  
+**Aliases**: `adminclaimslist`, `claimadminlist`
+
+List all administrative claims
 
 ___
 #### `/deleteclaim`
+**Permission**: griefprevention.admin.claim.command.delete.base  
+**Aliases**: `dc`
+
+Deletes the claim you're standing in, even if it's not your claim
 
 ___
 #### `/deleteallclaims [player]`
+**Permission**: griefprevention.admin.claim.command.delete-claims  
+**Aliases**: `dac`
+
+Delete all of another player's claims
 
 ___
 #### `/deletealladminclaims`
+**Permission**: griefprevention.admin.command.delete-admin-claims  
+
+Deletes all administrative claims
 
 ___
 #### `/ignoreclaims`
+**Permission**: griefprevention.admin.claim.command.ignore.base  
+**Aliases**: `ic`
+
+Toggles ignore claims mode
 
 ___
 #### `/claimclear <target> [<claim> [<world>]]`
+**Permission**: griefprevention.admin.claim.command.clear  
+
+Allows clearing of entities within one or more claims.
 
 ___
 #### `/claimpermissiongroup <group> [<permission> <value>]`
+**Permission**: griefprevention.admin.claim.command.permission-group  
+**Aliases**: `cpg`
+
+Sets a permission on a group with a claim context
 
 ___
 #### `/claimpermissionplayer <player> [<permission> <value>]`
+**Permission**: griefprevention.admin.claim.command.permission-player  
+**Aliases**: `cpp`
+
+Sets a permission on a player with a claim context
 
 ___
 #### `/restorenature`
+**Permission**: griefprevention.admin.command.restore-nature.base  
+**Aliases**: `rn`
+
+Switches the shovel tool to restoration mode
 
 ___
 #### `/restorenatureaggressive`
+**Permission**: griefprevention.admin.command.restore-nature.aggressive  
+**Aliases**: `rna`
+
+Switches the shovel tool to aggressive restoration mode
 
 ___
 #### `/restorenaturefill [radius]`
+**Permission**: griefprevention.admin.command.restore-nature.fill  
+**Aliases**: `rnf`
+
+Switches the shovel tool to fill mode
 
 ___
 #### `/unlockdrops`
+**Permission**: griefprevention.admin.command.unlock-drops
+
+Allows other players to pick up the items you dropped when you died
 
 ___
 #### `/gpdebug <player> <verbose>|[<verbose>]`
+**Permission**: griefprevention.admin.claim.command.debug
+
+Toggles debug
 
 ___
 #### `/gpreload`
+**Permission**: griefprevention.admin.command.reload
+
+Reloads Grief Prevention's configuration settings
 
 
 ### Chat
 
 ___
 #### `/ignoredplayerlist`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/ignoreplayer [player]`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/unignoreplayer [player]`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/separate <player1> <player2>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/unseparate <player1> <player2>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/softmute <player>`
+**Permission**: 
+**Aliases**: ``
 
 
 ### Misc
 
 ___
 #### `/gphelp`
+**Permission**: 
+**Aliases**: ``
 
 
 ### Trust
 
 ___
 #### `/accesstrust <player> <group>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/permissiontrust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/containertrust <player>|<group>`
 **Permission**: griefprevention.user.claim.command.trust.container  
 ___
 #### `/trust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/untrust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/untrustall <player>|<group>`
+**Permission**: 
+**Aliases**: ``
 
 ___
 #### `/trustlist`
+**Permission**: 
+**Aliases**: ``
 
