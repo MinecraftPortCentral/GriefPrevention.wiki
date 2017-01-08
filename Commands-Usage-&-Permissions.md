@@ -1,5 +1,3 @@
-Permissions
-
 This applies to version from 207 or higher.
 
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
