@@ -5,7 +5,7 @@
 * [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
 * [**Claim Management**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
 
-* [**Command Usage & Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)
+* [**Commands & Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
 
