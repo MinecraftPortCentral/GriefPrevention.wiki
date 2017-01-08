@@ -1,4 +1,6 @@
-This applies to version 207 or higher.
+Permissions
+
+This applies to version from 207 or higher.
 
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
@@ -24,43 +26,43 @@ Arguments Key: \<required\> [optional]
 * /buyclaimblocks [numberOfBlocks]
 * /cuboidclaims
 * /inheritpermissions
-* /claimlist [<player> [world]]
+* /claimlist [\<player\> [world]]
 * /claiminfo [id]
 * /sellclaimblocks [numberOfBlocks]
 * /claimsubdivide
 * /claimtransfer [player]
-* /containertrust <player>|<group>
-* /givepet cancel|<player>
+* /containertrust \<player\>|\<group\>
+* /givepet cancel|\<player\>
 * /claimname ["name"]
-* /playerinfo <player> <world>|<player>|[<world>]
-* /siege <player>
+* /playerinfo \<player\> \<world\>|\<player\>|[\<world\>]
+* /siege \<player\>
 
 ## Flags
 
 * /claimflagdebug
-* /claimflag [<flag> <source> <target> <value> [context] | <target> <value> [context]]
-* /claimflaggroup <group> <flag> <source> <target> <value> | <target> <value>
-* /claimflagplayer <player> <flag> <source> <target> <value> | <target> <value>
+* /claimflag [\<flag\> \<source\> \<target\> \<value\> [context] | \<target\> \<value\> [context]]
+* /claimflaggroup \<group\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>
+* /claimflagplayer \<player\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>
 * /claimflagreset
 
 ## Admin
 
-* /adjustbonusclaimblocks <player> <amount> [world]
-* /setaccruedclaimblocks <player> <amount> [<world>]
+* /adjustbonusclaimblocks \<player\> \<amount\> [world]
+* /setaccruedclaimblocks \<player\> \<amount\> [\<world\>]
 * /adminclaims
 * /adminclaimlist [world]
 * /deleteclaim
 * /deleteallclaims [player]
 * /deletealladminclaims
 * /ignoreclaims
-* /claimclear <target> [<claim> [<world>]]
-* /claimpermissiongroup <group> [<permission> <value>]
-* /claimpermissionplayer <player> [<permission> <value>]
+* /claimclear \<target\> [\<claim\> [\<world\>]]
+* /claimpermissiongroup \<group\> [\<permission\> \<value\>]
+* /claimpermissionplayer \<player\> [\<permission\> \<value\>]
 * /restorenature
 * /restorenatureaggressive
 * /restorenaturefill [radius]
 * /unlockdrops
-* /gpdebug <player> <verbose>|[<verbose>]
+* /gpdebug \<player\> \<verbose\>|[\<verbose\>]
 * /gpreload
 
 
@@ -69,9 +71,9 @@ Arguments Key: \<required\> [optional]
 * /ignoredplayerlist
 * /ignoreplayer [player]
 * /unignoreplayer [player]
-* /separate <player1> <player2>
-* /unseparate <player1> <player2>
-* /softmute <player>
+* /separate \<player1\> \<player2\>
+* /unseparate \<player1\> \<player2\>
+* /softmute \<player\>
 
 
 ## Misc
@@ -81,9 +83,9 @@ Arguments Key: \<required\> [optional]
 
 ## Trust
 
-* /accesstrust <player> <group>
-* /permissiontrust <player>|<group>
-* /trust <player>|<group>
-* /untrust <player>|<group>
-* /untrustall <player>|<group>
+* /accesstrust \<player\> \<group\>
+* /permissiontrust \<player\>|\<group\>
+* /trust \<player\>|\<group\>
+* /untrust \<player\>|\<group\>
+* /untrustall \<player\>|\<group\>
 * /trustlist
