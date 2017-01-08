@@ -4,7 +4,7 @@ All the examples are with the defaults at the time of writing this in mind.
 
 ## Claim Creation
 
-There are two types of claims admin and basic, which each having a 2D and 3D mode. To switch between types use `/adminclaims` and `/basicclaims`. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. The two different modes are defined in the way the claims are shaped, to switch between modes use `/cuboidclaims`: 2D claims will go from 5 blocks below the lowest point you marked to max Y-level, in 3D mode the Y-level is set depending on where exactly you clicked allowing for control over your exact claim size.  
+There are two types of claims admin and basic, with each having a 2D and 3D mode. To switch between types use `/adminclaims` and `/basicclaims`. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. The two different modes are defined in the way the claims are shaped, to switch between modes use `/cuboidclaims`: 2D claims will go from 5 blocks below the lowest point you marked to max Y-level, in 3D mode the Y-level is set depending on where exactly you clicked allowing for more control over your exact claim size.  
 For a player to claim chunks they need the permissions and enough claim-blocks for the size of their claim which can be configured with [Options](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options).
 
 ### Golden Shovel
@@ -24,7 +24,7 @@ Basic tool, you can use it to indicate the position of claims, and identify who 
 
 ## Claim Settings
 
-To get general information about claims use `/claiminfo` while standing in them. Hover over various things to find various things you can directly without entering any commands.
+To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
 There are also commands to change the claim name, greeting and farewell.
 
 ## Allowing other players to access your claim
