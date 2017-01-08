@@ -1,4 +1,4 @@
-This applies to version from 207 or higher.
+This applies to version from 207 or higher. This page only covers permissions for commands, to see all current permission go [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java).
 
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
