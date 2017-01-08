@@ -3,7 +3,7 @@ This applies to version from 207 or higher.
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
 
-The recommended permission plugin is [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274), but it also works with other like [PermissionsEX](https://forums.spongepowered.org/t/permissionsex-v2-0-api-5/6198).
+The recommended permission plugin is [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274), but it will also work with other ones like [PermissionsEX](https://forums.spongepowered.org/t/permissionsex-v2-0-api-5/6198).
 
 
 # Command Overview
