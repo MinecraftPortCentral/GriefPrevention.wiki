@@ -268,36 +268,51 @@ Resets a claim to flag defaults.
 
 ___
 #### `/accesstrust <player> <group>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.access  
+**Aliases**: `at`
+
+Grants a player entry to your claim(s) and use of your bed
 
 ___
 #### `/permissiontrust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.permission
+**Aliases**: `pt`
+
+Grants a player permission to grant their level of permission to others
 
 ___
 #### `/containertrust <player>|<group>`
 **Permission**: griefprevention.user.claim.command.trust.container  
+**Aliases**: `ct`
+
+Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers
+
 ___
 #### `/trust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.build  
+**Aliases**: `t`
+
+Grants a player edit access to your claim(s)
 
 ___
 #### `/untrust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.remove  
+**Aliases**: `ut`
+
+Revokes a player's access to your claim
 
 ___
 #### `/untrustall <player>|<group>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.remove  
+**Aliases**: `uta`
+
+Revokes a player's access to all your claims
 
 ___
 #### `/trustlist`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.claim.command.trust.list  
+
+Lists permissions for the claim you're standing in
 
 
 ### Admin
@@ -421,38 +436,49 @@ Reloads Grief Prevention's configuration settings
 
 ___
 #### `/ignoredplayerlist`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.admin.chat.command.list  
+**Aliases**: `ignoredlist`
+
+Lists the players you're ignoring in chat
 
 ___
 #### `/ignoreplayer [player]`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.chat.command.ignore  
+**Aliases**: `ignore`
+
+Ignores another player's chat messages
 
 ___
 #### `/unignoreplayer [player]`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.chat.command.unignore  
+**Aliases**: `unignore`
+
+Unignores another player's chat messages
 
 ___
 #### `/separate <player1> <player2>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.admin.chat.command.separate  
+
+Forces two players to ignore each other in chat
 
 ___
 #### `/unseparate <player1> <player2>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.admin.chat.command.unseparate  
+
+Reverses /separate
 
 ___
 #### `/softmute <player>`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.admin.chat.command.softmute  
+
+Toggles whether a player's messages will only reach other soft-muted players
 
 
 ### Misc
 
 ___
 #### `/gphelp`
-**Permission**: 
-**Aliases**: ``
+**Permission**: griefprevention.user.command.help  
+
+Lists detailed information on each command.
+
