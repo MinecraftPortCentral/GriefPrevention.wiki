@@ -93,136 +93,136 @@ Arguments Key: \<required\> [optional]
 
 ### Claims
 ___
-#### `abandonclaim`
+#### `/abandonclaim`
 **Permission**: griefprevention.user.claim.command.abandon  
 
 Abandons a claim
 
 ___
-#### `abandonallclaims`
+#### `/abandonallclaims`
 **Permission**: griefprevention.user.claim.command.abandon-all  
 
 Abandons ALL your claims
 
 ___
-#### `abandontoplevelclaim`
+#### `/abandontoplevelclaim`
 **Permission**: griefprevention.user.claim.command.abandon-top-level  
 
 Abandons a claim and all its subdivisions
 
 ___
-#### `banitem [item]`
+#### `/banitem [item]`
 **Permission**: griefprevention.user.claim.command.ban-item  
 
 Bans the specified item id or item in hand if no id is specified.
 
 ___
-#### `unbanitem [item]`
+#### `/unbanitem [item]`
 **Permission**: griefprevention.user.claim.command.unban-item  
 
 Unbans the specified item id or item in hand if no id is specified.
 
 ___
-#### `basicclaims`
+#### `/basicclaims`
 **Permission**: griefprevention.user.claim.command.basic-mode  
 **Aliases**: `bc`
 
 Switches the shovel tool back to basic claims mode.
 
 ___
-#### `claimbook [player]`
+#### `/claimbook [player]`
 **Permission**: griefprevention.user.claim.command.give.book  
 
 Gives a player a manual about claiming land.
 
 ___
-#### `claimfarewell \<"message"\>`
+#### `/claimfarewell <"message">`
 **Permission**: griefprevention.user.claim.command.farewell  
 
 Sets the farewell message of your claim
 
 ___
-#### `claimgreeting \<"message"\>`
+#### `/claimgreeting <"message">`
 **Permission**: griefprevention.user.claim.command.greeting  
 
 Sets the greeting message of your claim
 
 ___
-#### `buyclaimblocks [numberOfBlocks]`
+#### `/buyclaimblocks [numberOfBlocks]`
 **Permission**: griefprevention.user.claim.command.buy-blocks  
 **Aliases**: `buyclaim`
 
 Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `sellclaimblocks [numberOfBlocks]`
+#### `/sellclaimblocks [numberOfBlocks]`
 **Permission**: griefprevention.user.claim.command.sell-blocks  
 **Aliases**: `sellclaim`
 
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `cuboidclaims`
+#### `/cuboidclaims`
 **Permission**: griefprevention.user.claim.command.cuboid  
 **Aliases**: `cuboid`
 
 Toggles cuboid claims mode.
 
 ___
-#### `inheritpermissions`
+#### `/inheritpermissions`
 **Permission**: griefprevention.user.claim.command.inherit  
 **Aliases**: `inherit`
 
 Toggles subdivision inherit mode
 
 ___
-#### `claimlist [\<player\> [world]]`
+#### `/claimlist [<player> [world]]`
 **Permission**: griefprevention.user.claim.command.list  
 **Aliases**: `claimslist`
 
 List information about a player's claim blocks and claims.
 
 ___
-#### `claiminfo [id]`
+#### `/claiminfo [id]`
 **Permission**: griefprevention.user.claim.command.info.base  
 **Aliases**: `claimsinfo`
 
 Gets information about a claim you are standing in or by claim id.
 
 ___
-#### `claimsubdivide`
+#### `/claimsubdivide`
 **Permission**: griefprevention.user.claim.command.subdivide-mode  
 **Aliases**: `subdivideclaims`, `sc`
 
 Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
-#### `claimtransfer [player]`
+#### `/claimtransfer [player]`
 **Permission**: griefprevention.user.claim.command.transfer  
 **Aliases**: `transferclaim`
 
 Transfer the claim you're standing in to a player.
 
 ___
-#### `givepet cancel|\<player\>`
+#### `/givepet cancel|<player>`
 **Permission**: griefprevention.user.claim.command.give.pet  
 
 Allows a player to give away a pet they tamed.
 
 ___
-#### `claimname ["name"]`
+#### `/claimname ["name"]`
 **Permission**: griefprevention.user.claim.command.name  
 
 Sets the name of your claim
 
 ___
-#### `playerinfo \<player\> \<world\>|\<player\>|[\<world\>]`
+#### `/playerinfo <player> <world>|<player>|[<world>]`
 **Permission**: griefprevention.user.command.info.base and griefprevention.user.command.info.others  
 
 Gets information about a player
 
 ___
-#### `siege \<player\>`
+#### `/siege <player>`
 **Permission**: griefprevention.user.claim.command.siege  
 
 Initiates a siege versus another player
@@ -231,122 +231,122 @@ Initiates a siege versus another player
 ### Flags
 
 ___
-#### `claimflagdebug`
+#### `/claimflagdebug`
 
 ___
-#### `claimflag [\<flag\> \<source\> \<target\> \<value\> [context] | \<target\> \<value\> [context]]`
+#### `/claimflag [<flag> <source> <target> <value> [context] | <target> <value> [context]]`
 
 ___
-#### `claimflaggroup \<group\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>`
+#### `/claimflaggroup <group> <flag> <source> <target> <value> | <target> <value>`
 
 ___
-#### `claimflagplayer \<player\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>`
+#### `/claimflagplayer <player> <flag> <source> <target> <value> | <target> <value>`
 
 ___
-#### `claimflagreset`
+#### `/claimflagreset`
 
 
 ### Admin
 
 ___
-#### `adjustbonusclaimblocks \<player\> \<amount\> [world]`
+#### `/adjustbonusclaimblocks <player> <amount> [world]`
 
 ___
-#### `setaccruedclaimblocks \<player\> \<amount\> [\<world\>]`
+#### `/setaccruedclaimblocks <player> <amount> [<world>]`
 
 ___
-#### `adminclaims`
+#### `/adminclaims`
 
 ___
-#### `adminclaimlist [world]`
+#### `/adminclaimlist [world]`
 
 ___
-#### `deleteclaim`
+#### `/deleteclaim`
 
 ___
-#### `deleteallclaims [player]`
+#### `/deleteallclaims [player]`
 
 ___
-#### `deletealladminclaims`
+#### `/deletealladminclaims`
 
 ___
-#### `ignoreclaims`
+#### `/ignoreclaims`
 
 ___
-#### `claimclear \<target\> [\<claim\> [\<world\>]]`
+#### `/claimclear <target> [<claim> [<world>]]`
 
 ___
-#### `claimpermissiongroup \<group\> [\<permission\> \<value\>]`
+#### `/claimpermissiongroup <group> [<permission> <value>]`
 
 ___
-#### `claimpermissionplayer \<player\> [\<permission\> \<value\>]`
+#### `/claimpermissionplayer <player> [<permission> <value>]`
 
 ___
-#### `restorenature`
+#### `/restorenature`
 
 ___
-#### `restorenatureaggressive`
+#### `/restorenatureaggressive`
 
 ___
-#### `restorenaturefill [radius]`
+#### `/restorenaturefill [radius]`
 
 ___
-#### `unlockdrops`
+#### `/unlockdrops`
 
 ___
-#### `gpdebug \<player\> \<verbose\>|[\<verbose\>]`
+#### `/gpdebug <player> <verbose>|[<verbose>]`
 
 ___
-#### `gpreload`
+#### `/gpreload`
 
 
 ### Chat
 
 ___
-#### `ignoredplayerlist`
+#### `/ignoredplayerlist`
 
 ___
-#### `ignoreplayer [player]`
+#### `/ignoreplayer [player]`
 
 ___
-#### `unignoreplayer [player]`
+#### `/unignoreplayer [player]`
 
 ___
-#### `separate \<player1\> \<player2\>`
+#### `/separate <player1> <player2>`
 
 ___
-#### `unseparate \<player1\> \<player2\>`
+#### `/unseparate <player1> <player2>`
 
 ___
-#### `softmute \<player\>`
+#### `/softmute <player>`
 
 
 ### Misc
 
 ___
-#### `gphelp`
+#### `/gphelp`
 
 
 ### Trust
 
 ___
-#### `accesstrust \<player\> \<group\>
+#### `/accesstrust <player> <group>
 
 ___
-#### `permissiontrust \<player\>|\<group\>
+#### `/permissiontrust <player>|<group>
 
 ___
-#### `containertrust \<player\>|\<group\>
+#### `/containertrust <player>|<group>
 **Permission**: griefprevention.user.claim.command.trust.container  
 ___
-#### `trust \<player\>|\<group\>
+#### `/trust <player>|<group>
 
 ___
-#### `untrust \<player\>|\<group\>
+#### `/untrust <player>|<group>
 
 ___
-#### `untrustall \<player\>|\<group\>
+#### `/untrustall <player>|<group>
 
 ___
-#### `trustlist
+#### `/trustlist
 
