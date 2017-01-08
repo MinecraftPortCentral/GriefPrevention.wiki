@@ -42,6 +42,16 @@ Arguments Key: \<required\> [optional]
 * [/claimflagplayer \<player\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#claimflagplayer-player-flag-source-target-value--target-value)
 * [/claimflagreset](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#claimflagreset)
 
+### Trust
+
+* [/accesstrust \<player\> \<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#accesstrust-player-group)
+* [/permissiontrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#permissiontrust-playergroup)
+* [/containertrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#containertrust-playergroup)
+* [/trust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trust-playergroup)
+* [/untrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#untrust-playergroup)
+* [/untrustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#untrustall-playergroup)
+* [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trustlist)
+
 ### Admin
 
 * [/adjustbonusclaimblocks \<player\> \<amount\> [world]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#adjustbonusclaimblocks-player-amount-world)
@@ -62,7 +72,6 @@ Arguments Key: \<required\> [optional]
 * [/gpdebug \<player\> \<verbose\>|[\<verbose\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#gpdebug-player-verboseverbose)
 * [/gpreload](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#gpreload)
 
-
 ### Chat
 
 * [/ignoredplayerlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#ignoredplayerlist)
@@ -76,18 +85,6 @@ Arguments Key: \<required\> [optional]
 ### Misc
 
 * [/gphelp](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#gphelp)
-
-
-### Trust
-
-* [/accesstrust \<player\> \<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#accesstrust-player-group)
-* [/permissiontrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#permissiontrust-playergroup)
-* [/containertrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#containertrust-playergroup)
-* [/trust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trust-playergroup)
-* [/untrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#untrust-playergroup)
-* [/untrustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#untrustall-playergroup)
-* [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trustlist)
-
 
 
 # Command Detail
@@ -267,6 +264,42 @@ ___
 Resets a claim to flag defaults.
 
 
+### Trust
+
+___
+#### `/accesstrust <player> <group>`
+**Permission**: 
+**Aliases**: ``
+
+___
+#### `/permissiontrust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
+
+___
+#### `/containertrust <player>|<group>`
+**Permission**: griefprevention.user.claim.command.trust.container  
+___
+#### `/trust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
+
+___
+#### `/untrust <player>|<group>`
+**Permission**: 
+**Aliases**: ``
+
+___
+#### `/untrustall <player>|<group>`
+**Permission**: 
+**Aliases**: ``
+
+___
+#### `/trustlist`
+**Permission**: 
+**Aliases**: ``
+
+
 ### Admin
 
 ___
@@ -423,40 +456,3 @@ ___
 #### `/gphelp`
 **Permission**: 
 **Aliases**: ``
-
-
-### Trust
-
-___
-#### `/accesstrust <player> <group>`
-**Permission**: 
-**Aliases**: ``
-
-___
-#### `/permissiontrust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
-
-___
-#### `/containertrust <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.container  
-___
-#### `/trust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
-
-___
-#### `/untrust <player>|<group>`
-**Permission**: 
-**Aliases**: ``
-
-___
-#### `/untrustall <player>|<group>`
-**Permission**: 
-**Aliases**: ``
-
-___
-#### `/trustlist`
-**Permission**: 
-**Aliases**: ``
-
