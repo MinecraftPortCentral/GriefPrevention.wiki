@@ -20,6 +20,7 @@ The shovel can also be used to subdivide a claim. To switch to that mode, use `/
 Basic tool, you can use it to indicate the position of claims, and identify who the owners of the claims are.
 
 * Right clicking shows existing claim locations
+* Shift right clicking searches for all claims in a 100 block radius and shows their location
 * Left clicking hides the markers
 
 ## Claim Settings
