@@ -55,34 +55,34 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 # Admin
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.admin.claim.command.adjust-claim-blocks |  |
+| griefprevention.admin.claim.command.adjust-claim-blocks | Allows to edit amount of bonus claim blocks |
 | griefprevention.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
 | griefprevention.admin.claim.command.clear |  |
 | griefprevention.admin.claim.command.permission-group |  |
 | griefprevention.admin.claim.command.permission-player |  |
 | griefprevention.admin.claim.command.debug |  |
-| griefprevention.admin.claim.command.delete.base |  |
-| griefprevention.admin.claim.command.delete.basic |  |
-| griefprevention.admin.claim.command.delete.admin |  |
-| griefprevention.admin.claim.command.delete-claims |  |
-| griefprevention.admin.command.delete-admin-claims |  |
+| griefprevention.admin.claim.command.delete.base | Allows to use the deleteclaim command  |
+| griefprevention.admin.claim.command.delete.basic | Allows to delete basic claims |
+| griefprevention.admin.claim.command.delete.admin | Allows to delete admin claims |
+| griefprevention.admin.claim.command.delete-claims | Allows to delete all of another player's claims |
+| griefprevention.admin.command.delete-admin-claims | Allows to delete all admin claims |
 | griefprevention.admin.claim.command.list.admin | Allows to list about admin claims |
-| griefprevention.admin.command.set-accrued-claim-blocks |  |
+| griefprevention.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
 | griefprevention.admin.command.restore-nature.base |  |
 | griefprevention.admin.command.restore-nature.aggressive |  |
 | griefprevention.admin.command.restore-nature.fill |  |
-| griefprevention.admin.command.reload |  |
-| griefprevention.admin.claim.set-admin-flags |  |
+| griefprevention.admin.command.reload | Allows to reload GP |
+| griefprevention.admin.claim.set-admin-flags | Allows to edit flags in an admin claim |
 | griefprevention.admin.claim.list.basic | Allows to list about basic claims |
-| griefprevention.admin.claim.flag |  |
+| griefprevention.admin.claim.flag | Allows to edit any flag |
 | griefprevention.admin.flag-defaults |  |
 | griefprevention.admin.flag-overrides |  |
 | griefprevention.admin.claim.wilderness |  |
 | griefprevention.admin.claim.manage.options |  |
-| griefprevention.admin.claim.command.ignore.base |  |
-| griefprevention.admin.claim.command.ignore.basic |  |
-| griefprevention.admin.claim.command.ignore.admin |  |
-| griefprevention.admin.claim.command.ignore.wilderness |  |
+| griefprevention.admin.claim.command.ignore.base | Allows to use the ignore claims command |
+| griefprevention.admin.claim.command.ignore.basic | Allows to ignore basic claim flags |
+| griefprevention.admin.claim.command.ignore.admin | Allows to ignore admin claim flags |
+| griefprevention.admin.claim.command.ignore.wilderness | Allows to ignore wilderness claim flags |
 | griefprevention.admin.claim.cuboid |  |
 | griefprevention.admin.claim.resize.admin |  |
 | griefprevention.admin.claim.resize.admin.subdivision |  |
