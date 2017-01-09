@@ -56,7 +56,7 @@ Resets a claim to flag defaults, the defaults can be edited in the configs.
 
 ## Usage Examples
 
-Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly.
+Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly. More examples can be found in-game, just run `/cf` and hover over the different flags!
 
 ### Example 1
 
