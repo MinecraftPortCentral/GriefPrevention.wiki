@@ -33,7 +33,7 @@ it as a dependency in your `@Plugin` declaration.
 ```
 
 ### Creating an Instance
-
+Example plugin main class:
 ```java
 import me.ryanhamshire.griefprevention.GriefPrevention;
 import me.ryanhamshire.griefprevention.api.GriefPreventionApi;
@@ -60,7 +60,7 @@ public class MyAddon {
 ```
 
 ### Using the GriefPrevention API
-Example method on creating and saving a claim using the GP API.
+Example method on creating and saving a claim using the GP API:
 ```java
 import me.ryanhamshire.griefprevention.api.claim.Claim;
 import me.ryanhamshire.griefprevention.api.claim.ClaimManager;
