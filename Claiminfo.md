@@ -1,24 +1,8 @@
 `/claiminfo` will show you information about a claim and allows to change a few claim specific settings.
 
-Example output (`*clickable*`) :
-```
-*Admin Settings*
-Name : Blood's Claim
-Owner : bloodmc
-Type : 2D *BASIC* (262144 blocks )
-Accessors : none
-Builders : phit
-Containers : none
-Managers : none
-Greeting : Welcome to my claim
-Farewell : byee
-World : world
-Created : Sat Jan 07 11:05:06 CET 2017
-LastActive : Mon Jan 09 17:30:06 CET 2017
-UUID : 722d787a-64bb-40f9-97d5-5428474249db
-NorthCorners : NW : *(512, 65, 0)* NE : *(1023, 65, 0)*
-SouthCorners : SW : *(512, 65, 511)* SE : *(1023, 65, 511)*
-```
+## Example output
+
+![/claiminfo example output](https://i.imgur.com/fdHl6Fz.png)
 
 ## Admin Settings
 When you have control over claim a admin settings button will appear at the top of the claiminfo output.
