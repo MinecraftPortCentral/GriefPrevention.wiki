@@ -76,7 +76,7 @@ To allow Pixelmon Pokeballs to interact with any blocks in all basic claims, has
 
 To prevent only players from using portals that are in the group "Jailed" in all admin claims. Has to execute while standing in an admin claim.
 
-`/cfg Jailes portal-use minecraft:player any false override`
+`/cfg Jailed portal-use minecraft:player any false override`
 
 ### Example 4
 
