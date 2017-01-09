@@ -11,9 +11,13 @@
 * [**Commands & Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
+* [**Claiminfo**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claiminfo)
+* [**Trust System**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Trust-System)
 
 ### Modspecifics
 * [**Pixelmon**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Pixelmon)
 
+### Developers
+* [**Using the API**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/API)
 
 
