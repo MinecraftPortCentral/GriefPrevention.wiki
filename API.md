@@ -25,7 +25,7 @@ it as a dependency in your `@Plugin` declaration.
 @Plugin(id = "gpapiexample",
         name = "My GP Addon",
         version = "1.0.0",
-        description = "The best addon to the protection plugin ever conceived",
+        description = "The best addon to the greatest protection plugin ever conceived",
         authors = {"bloodshot"},
         dependencies = {
                 @Dependency(id = "griefprevention")
