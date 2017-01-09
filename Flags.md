@@ -1,7 +1,88 @@
 # Flags
 Flags allow for very specific control of actions by Players or Groups both inside and outside of claims.
 Default Flags can be overridden or per claim specific Flags can be used.
-Using **/cf** Provides you a UI to edit any flags
+Using `/cf` Provides you a UI to edit the default flags for the claim you are in.
+## Index
+* [Commands](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#commands)
+  * [Arguments](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#arguments)
+  * [Commandlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#commandlist)
+* [Usage Examples](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#usage-examples)
+* [Available Flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#available-flags)
+
+## Commands
+
+### Arguments
+
+`<mandatory> [optional]`
+
+| Arguments | Description |
+| --------- | ----------- |
+| `<flag>` | The action or event to manage [`flag`](#available-flags) |
+| `[source]` | What triggers the flag ie. `minecraft:player`, these can be skipped if no source will be used |
+| `<target>` | What is to be affected by the action ie. `minecraft:dirt` |
+| `<value>` | Whether to allow, deny or remove the flag `false|undefined|true`, instead of `undefined` you can use `0` |
+| `[context]`| Optional claim the command applies to e.g. `override` will apply it to all claims of that type | 
+
+### Commandlist
+___
+#### `/claimflagdebug`
+**Aliases**: `cfd`
+
+Toggles claim flag debug mode
+
+___
+#### `/claimflag [<flag> [<source>] <target> <value> [context]]`
+**Aliases**: `cf`
+
+Edits flags, can apply to claim types or specific claims.
+
+___
+#### `/claimflaggroup <group> [<flag> [<source>] <target> <value> [context]]`
+**Aliases**: `cfg`
+
+Edits flags that apply to a group.
+
+___
+#### `/claimflagplayer <player> [<flag> [<source>] <target> <value> [context]]`
+**Aliases**: `cfp`
+
+Edits flags that apply to a player.
+
+___
+#### `/claimflagreset`
+**Aliases**: `cfr`
+
+Resets a claim to flag defaults, the defaults can be edited in the configs.
+
+## Usage Examples
+
+Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly.
+
+### Example 1
+
+To prevent any source from breaking dirt blocks, in the claim you are standing in.  
+`/cf block-break minecraft:dirt false`
+
+Specifying no modid will always default to minecraft.
+
+
+### Example 2
+
+To allow Pixelmon Pokeballs to interact with any blocks in all basic claims, has to be run while standing in a basic claim.
+
+`/cf projectile-impact-block pixelmon:occupiedpokeball any true override`
+
+### Example 3
+
+To prevent only players from using portals that are in the group "Jailed" in all admin claims. Has to execute while standing in an admin claim.
+
+`/cfg Jailes portal-use minecraft:player any false override`
+
+### Example 4
+
+To prevent a player called "notch" from rightlicking any bed, in the chunk you are standing in.
+
+`/cfp notch interact-block-secondary minecraft:bed false`
 
 ## Available Flags
 All Info provided inside () will be one of the examples.
@@ -39,28 +120,3 @@ All Info provided inside () will be one of the examples.
 - **portal-use** - Use to manage use portals (Control the use of Nether portals)
 - **projectile-impact-block** - Use to manage a projectile hitting a block (When an arrow hits a dirt block)
 - **projectile-impact-entity** - Use to manage a projectile hitting a entity (When an arrow hits a Pixelmon|Mobs)
-
-## Usage
-
-Flags can be applied to Players, Groups with or without a specific claim context. The can also be applied to all Basic|Wilderness|Admin Claims directly.
-
-### Commands
-
-| Target | Command |
-| ------ | ------- |
-| Player (Global) | Add the following permission to the player:<br />`griefprevention.flag.<flag>` |
-| Player (Claim) | `/cfp  <flag> [source] <target> <value>` |
-| Group (Global) | Add the following permission to the group:<br />`griefprevention.flag.<flag>` |
-| Group (Claim) | `/cfg <flag> [source] <target> <value>` |
-| Claim | `/cf <flag> [source] <target> <value>` |
-
-### Command Arguments
-
-`<mandatory> [optional]`
-
-| Arguments | Description |
-| --------- | ----------- |
-| `<flag>` | The action or event to manage [`flag`](#available-flags) |
-| `[source]` | What triggers the flag ie. `minecraft:player`, these can be skipped if no source will be used |
-| `<target>` | What is to be affected by the action ie. `minecraft:dirt` |
-| `<value>` | Whether to allow, deny or remove the flag `false|undefined|true`, instead of `undefined` you can use `0` |
