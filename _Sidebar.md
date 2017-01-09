@@ -8,7 +8,8 @@
 * [**Claim Management**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
 
 ### Advanced Usage
-* [**Commands & Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions)
+* [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
+* [**Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
 * [**Claiminfo**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claiminfo)
