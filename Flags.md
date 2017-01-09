@@ -21,7 +21,7 @@ Using `/cf` Provides you a UI to edit the default flags for the claim you are in
 | `[source]` | What triggers the flag ie. `minecraft:player`, these can be skipped if no source will be used |
 | `<target>` | What is to be affected by the action ie. `minecraft:dirt` |
 | `<value>` | Whether to allow, deny or remove the flag `false|undefined|true`, instead of `undefined` you can use `0` |
-| `[context]`| Optional claim the command applies to e.g. `override` will apply it to all claims of that type | 
+| `[context]`| Optional current options:<br>`override` will apply it to all claims of that type<br>`default` will set as default for type you're standing in so all newly created claims will get that flag | 
 
 ### Commandlist
 ___
@@ -60,10 +60,10 @@ Flags can be applied to Players, Groups with or without a specific claim context
 
 ### Example 1
 
-To prevent any source from breaking dirt blocks, in the claim you are standing in.  
-`/cf block-break minecraft:dirt false`
+To prevent any source from breaking lime wool blocks, in the claim you are standing in.  
+`/cf block-break minecraft:wool.5 false`
 
-Specifying no modid will always default to minecraft.
+Specifying no modid will always default to minecraft. The format for blocks is `modid:blockid.meta`, if meta sn't specified 0 is used.
 
 
 ### Example 2
@@ -83,6 +83,11 @@ To prevent only players from using portals that are in the group "Jailed" in all
 To prevent a player called "notch" from rightlicking any bed, in the chunk you are standing in.
 
 `/cfp notch interact-block-secondary minecraft:bed false`
+
+### Example 5
+To prevent pixelmon's command '/shop select' from being run, in the chunk you are standing in.
+
+`/cf command-execute pixelmon:shop[select] false`
 
 ## Available Flags
 All Info provided inside () will be one of the examples.
