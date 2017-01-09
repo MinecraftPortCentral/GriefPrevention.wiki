@@ -84,137 +84,104 @@ Arguments Key: \<required\> [optional]
 ### Claims
 ___
 #### `/abandonclaim`
-**Permission**: griefprevention.user.claim.command.abandon  
-
 Abandons a claim
 
 ___
 #### `/abandonallclaims`
-**Permission**: griefprevention.user.claim.command.abandon-all  
-
 Abandons ALL your claims
 
 ___
 #### `/abandontoplevelclaim`
-**Permission**: griefprevention.user.claim.command.abandon-top-level  
-
 Abandons a claim and all its subdivisions
 
 ___
 #### `/banitem [item]`
-**Permission**: griefprevention.user.claim.command.ban-item  
-
 Bans the specified item id or item in hand if no id is specified.
 
 ___
 #### `/unbanitem [item]`
-**Permission**: griefprevention.user.claim.command.unban-item  
-
 Unbans the specified item id or item in hand if no id is specified.
 
 ___
 #### `/basicclaims`
-**Permission**: griefprevention.user.claim.command.basic-mode  
 **Aliases**: `bc`
 
 Switches the shovel tool back to basic claims mode.
 
 ___
 #### `/claimbook [player]`
-**Permission**: griefprevention.user.claim.command.give.book  
-
 Gives a player a manual about claiming land.
 
 ___
 #### `/claimfarewell <"message">`
-**Permission**: griefprevention.user.claim.command.farewell  
-
 Sets the farewell message of your claim
 
 ___
 #### `/claimgreeting <"message">`
-**Permission**: griefprevention.user.claim.command.greeting  
-
 Sets the greeting message of your claim
 
 ___
 #### `/buyclaimblocks [numberOfBlocks]`
-**Permission**: griefprevention.user.claim.command.buy-blocks  
 **Aliases**: `buyclaim`
 
 Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
 
 ___
 #### `/sellclaimblocks [numberOfBlocks]`
-**Permission**: griefprevention.user.claim.command.sell-blocks  
 **Aliases**: `sellclaim`
 
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
 #### `/cuboidclaims`
-**Permission**: griefprevention.user.claim.command.cuboid  
 **Aliases**: `cuboid`
 
 Toggles cuboid claims mode.
 
 ___
 #### `/inheritpermissions`
-**Permission**: griefprevention.user.claim.command.inherit  
 **Aliases**: `inherit`
 
 Toggles subdivision inherit mode
 
 ___
 #### `/claimlist [<player> [world]]`
-**Permission**: griefprevention.user.claim.command.list  
 **Aliases**: `claimslist`
 
 List information about a player's claim blocks and claims.
 
 ___
 #### `/claiminfo [id]`
-**Permission**: griefprevention.user.claim.command.info.base  
 **Aliases**: `claimsinfo`
 
 Gets information about a claim you are standing in or by claim id.
 
 ___
 #### `/claimsubdivide`
-**Permission**: griefprevention.user.claim.command.subdivide-mode  
 **Aliases**: `subdivideclaims`, `sc`
 
 Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
 #### `/claimtransfer [player]`
-**Permission**: griefprevention.user.claim.command.transfer  
 **Aliases**: `transferclaim`
 
 Transfer the claim you're standing in to a player.
 
 ___
 #### `/givepet cancel|<player>`
-**Permission**: griefprevention.user.claim.command.give.pet  
-
 Allows a player to give away a pet they tamed.
 
 ___
 #### `/claimname ["name"]`
-**Permission**: griefprevention.user.claim.command.name  
-
 Sets the name of your claim
 
 ___
 #### `/playerinfo <player> <world>|<player>|[<world>]`
-**Permission**: griefprevention.user.command.info.base and griefprevention.user.command.info.others  
-
 Gets information about a player
 
 ___
 #### `/siege <player>`
-**Permission**: griefprevention.user.claim.command.siege  
-
 Initiates a siege versus another player
 
 
@@ -222,35 +189,30 @@ Initiates a siege versus another player
 
 ___
 #### `/claimflagdebug`
-**Permission**: griefprevention.user.claim.command.flag.debug  
 **Aliases**: `cfd`
 
 Toggles claim flag debug mode
 
 ___
 #### `/claimflag [<flag> <source> <target> <value> [context] | <target> <value> [context]]`
-**Permission**: griefprevention.user.claim.command.flag.base  
 **Aliases**: `cf`
 
 Gets/Sets claim flags in the claim you are standing in.
 
 ___
 #### `/claimflaggroup <group> <flag> <source> <target> <value> | <target> <value>`
-**Permission**: griefprevention.user.claim.command.flag.group  
 **Aliases**: `cfg`
 
 Gets/Sets flag permission for a group in claim you are standing in.
 
 ___
 #### `/claimflagplayer <player> <flag> <source> <target> <value> | <target> <value>`
-**Permission**: griefprevention.user.claim.command.flag.player  
 **Aliases**: `cfp`
 
 Adds flag permission to player.
 
 ___
 #### `/claimflagreset`
-**Permission**: griefprevention.user.claim.command.flag.reset  
 **Aliases**: `cfr`
 
 Resets a claim to flag defaults.
@@ -260,50 +222,42 @@ Resets a claim to flag defaults.
 
 ___
 #### `/accesstrust <player> <group>`
-**Permission**: griefprevention.user.claim.command.trust.access  
 **Aliases**: `at`
 
 Grants a player entry to your claim(s) and use of your bed
 
 ___
 #### `/permissiontrust <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.permission
 **Aliases**: `pt`
 
 Grants a player permission to grant their level of permission to others
 
 ___
 #### `/containertrust <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.container  
 **Aliases**: `ct`
 
 Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers
 
 ___
 #### `/trust <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.build  
 **Aliases**: `t`
 
 Grants a player edit access to your claim(s)
 
 ___
 #### `/untrust <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.remove  
 **Aliases**: `ut`
 
 Revokes a player's access to your claim
 
 ___
 #### `/untrustall <player>|<group>`
-**Permission**: griefprevention.user.claim.command.trust.remove  
 **Aliases**: `uta`
 
 Revokes a player's access to all your claims
 
 ___
 #### `/trustlist`
-**Permission**: griefprevention.user.claim.command.trust.list  
-
 Lists permissions for the claim you're standing in
 
 
@@ -311,116 +265,94 @@ Lists permissions for the claim you're standing in
 
 ___
 #### `/adjustbonusclaimblocks <player> <amount> [world]`
-**Permission**: griefprevention.admin.claim.command.adjust-claim-blocks  
 **Aliases**: `acb`
 
 Adds or subtracts bonus claim blocks for a player
 
 ___
 #### `/setaccruedclaimblocks <player> <amount> [<world>]`
-**Permission**: griefprevention.admin.command.set-accrued-claim-blocks  
 **Aliases**: `scb`
 
 Updates a player's accrued claim block total.
 
 ___
 #### `/adminclaims`
-**Permission**: griefprevention.admin.claim.command.admin-mode  
 **Aliases**: `ac`
 
 Switches the shovel tool to administrative claims mode
 
 ___
 #### `/adminclaimlist [world]`
-**Permission**: griefprevention.admin.claim.command.list.admin  
 **Aliases**: `adminclaimslist`, `claimadminlist`
 
 List all administrative claims
 
 ___
 #### `/deleteclaim`
-**Permission**: griefprevention.admin.claim.command.delete.base  
 **Aliases**: `dc`
 
 Deletes the claim you're standing in, even if it's not your claim
 
 ___
 #### `/deleteallclaims [player]`
-**Permission**: griefprevention.admin.claim.command.delete-claims  
 **Aliases**: `dac`
 
 Delete all of another player's claims
 
 ___
 #### `/deletealladminclaims`
-**Permission**: griefprevention.admin.command.delete-admin-claims  
-
 Deletes all administrative claims
 
 ___
 #### `/ignoreclaims`
-**Permission**: griefprevention.admin.claim.command.ignore.base  
 **Aliases**: `ic`
 
 Toggles ignore claims mode
 
 ___
 #### `/claimclear <target> [<claim> [<world>]]`
-**Permission**: griefprevention.admin.claim.command.clear  
-
 Allows clearing of entities within one or more claims.
 
 ___
 #### `/claimpermissiongroup <group> [<permission> <value>]`
-**Permission**: griefprevention.admin.claim.command.permission-group  
 **Aliases**: `cpg`
 
 Sets a permission on a group with a claim context
 
 ___
 #### `/claimpermissionplayer <player> [<permission> <value>]`
-**Permission**: griefprevention.admin.claim.command.permission-player  
 **Aliases**: `cpp`
 
 Sets a permission on a player with a claim context
 
 ___
 #### `/restorenature`
-**Permission**: griefprevention.admin.command.restore-nature.base  
 **Aliases**: `rn`
 
 Switches the shovel tool to restoration mode
 
 ___
 #### `/restorenatureaggressive`
-**Permission**: griefprevention.admin.command.restore-nature.aggressive  
 **Aliases**: `rna`
 
 Switches the shovel tool to aggressive restoration mode
 
 ___
 #### `/restorenaturefill [radius]`
-**Permission**: griefprevention.admin.command.restore-nature.fill  
 **Aliases**: `rnf`
 
 Switches the shovel tool to fill mode
 
 ___
 #### `/unlockdrops`
-**Permission**: griefprevention.admin.command.unlock-drops
-
 Allows other players to pick up the items you dropped when you died
 
 ___
 #### `/gpdebug <player> <verbose>|[<verbose>]`
-**Permission**: griefprevention.admin.claim.command.debug
-
 Toggles debug
 
 ___
 #### `/gpreload`
-**Permission**: griefprevention.admin.command.reload
-
 Reloads Grief Prevention's configuration settings
 
 
@@ -428,41 +360,32 @@ Reloads Grief Prevention's configuration settings
 
 ___
 #### `/ignoredplayerlist`
-**Permission**: griefprevention.admin.chat.command.list  
 **Aliases**: `ignoredlist`
 
 Lists the players you're ignoring in chat
 
 ___
 #### `/ignoreplayer [player]`
-**Permission**: griefprevention.user.chat.command.ignore  
 **Aliases**: `ignore`
 
 Ignores another player's chat messages
 
 ___
 #### `/unignoreplayer [player]`
-**Permission**: griefprevention.user.chat.command.unignore  
 **Aliases**: `unignore`
 
 Unignores another player's chat messages
 
 ___
 #### `/separate <player1> <player2>`
-**Permission**: griefprevention.admin.chat.command.separate  
-
 Forces two players to ignore each other in chat
 
 ___
 #### `/unseparate <player1> <player2>`
-**Permission**: griefprevention.admin.chat.command.unseparate  
-
 Reverses /separate
 
 ___
 #### `/softmute <player>`
-**Permission**: griefprevention.admin.chat.command.softmute  
-
 Toggles whether a player's messages will only reach other soft-muted players
 
 
@@ -470,7 +393,5 @@ Toggles whether a player's messages will only reach other soft-muted players
 
 ___
 #### `/gphelp`
-**Permission**: griefprevention.user.command.help  
-
 Lists detailed information on each command.
 
