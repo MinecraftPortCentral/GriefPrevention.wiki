@@ -1,4 +1,4 @@
-⚠️ This wiki page is for version 2.3.0.207 or newer, for 1.8.9 permissions check [this page](https://github.com/MinecraftPortCentral/GriefPrevention/blob/1.8.9/src/me/ryanhamshire/griefprevention/GPPermissions.java#L25). ⚠️ 
+⚠️  This wiki page is for version 2.3.0.207 or newer, for 1.8.9 permissions check [this page](https://github.com/MinecraftPortCentral/GriefPrevention/blob/1.8.9/src/me/ryanhamshire/griefprevention/GPPermissions.java#L25). ⚠️ 
 
 If you want to have a quickstart, there are 2 basic permissions you can give ```griefprevention.user``` to your players and ```griefprevention.admin``` to your staff.
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
@@ -45,18 +45,18 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 # Flags
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.claim.flag |  |
-| griefprevention.user.claim.command.flag.base |  |
-| griefprevention.user.claim.command.flag.debug |  |
-| griefprevention.user.claim.command.flag.player |  |
-| griefprevention.user.claim.command.flag.group |  |
-| griefprevention.user.claim.command.flag.reset |  |
+| griefprevention.user.claim.flag | Allows player to edit user-claim-flags in their own claim |
+| griefprevention.user.claim.command.flag.base | Allows to use the claimflag command |
+| griefprevention.user.claim.command.flag.debug | Allows to toggle claim flag debug mode  |
+| griefprevention.user.claim.command.flag.player | Allows to use the claimflag for players command |
+| griefprevention.user.claim.command.flag.group | Allows to use the claimflag for groups command |
+| griefprevention.user.claim.command.flag.reset | Allows to use the claimreset command |
 
 # Admin
 | Permission Node | Description |
 | --------- | ----------- |
 | griefprevention.admin.claim.command.adjust-claim-blocks |  |
-| griefprevention.admin.claim.command.admin-mode |  |
+| griefprevention.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
 | griefprevention.admin.claim.command.clear |  |
 | griefprevention.admin.claim.command.permission-group |  |
 | griefprevention.admin.claim.command.permission-player |  |
@@ -97,27 +97,27 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 # Chat
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.chat.command.ignore |  |
-| griefprevention.user.chat.command.unignore |  |
-| griefprevention.admin.chat.command.list |  |
-| griefprevention.admin.chat.command.separate |  |
-| griefprevention.admin.chat.command.unseparate |  |
-| griefprevention.admin.chat.command.softmute |  |
-| griefprevention.admin.chat.not-ignorable |  |
-| griefprevention.admin.chat.spam-override |  |
-| griefprevention.admin.chat.eavesdrop |  |
+| griefprevention.user.chat.command.ignore | Allows to ignore players |
+| griefprevention.user.chat.command.unignore | Allows to unignore players |
+| griefprevention.admin.chat.command.list | Allows to list ignored players |
+| griefprevention.admin.chat.command.separate | Allows to seperate players |
+| griefprevention.admin.chat.command.unseparate | Allows to unseperate players |
+| griefprevention.admin.chat.command.softmute | Allows to softmute players |
+| griefprevention.admin.chat.not-ignorable | Player can't be ignored |
+| griefprevention.admin.chat.spam-override | Player isn't affected by spam filter |
+| griefprevention.admin.chat.eavesdrop | Player can see softmuted messages |
 
 # Misc
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.command.help |  |
+| griefprevention.user.command.help | Allows to you the view the help |
 
 # Trust
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.claim.command.trust.access |  |
-| griefprevention.user.claim.command.trust.container |  |
-| griefprevention.user.claim.command.trust.build |  |
-| griefprevention.user.claim.command.trust.permission |  |
-| griefprevention.user.claim.command.trust.list |  |
-| griefprevention.user.claim.command.trust.remove |  |
+| griefprevention.user.claim.command.trust.access | Allows to add accessors |
+| griefprevention.user.claim.command.trust.container | Allows to add containers |
+| griefprevention.user.claim.command.trust.build | Allows to add builders |
+| griefprevention.user.claim.command.trust.permission | Allows to add managers |
+| griefprevention.user.claim.command.trust.list | Allows to list trusted players |
+| griefprevention.user.claim.command.trust.remove | Allows to untrust players |
