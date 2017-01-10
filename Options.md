@@ -9,3 +9,13 @@ Option                                           | Default Value | Description |
 ```griefprevention.player-claim-expiration```    |   14          | Number of days of inactivity before an unused claim will be deleted.
 
 Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
+
+## Command Examples
+
+### LuckPerms
+
+`/lp user/group <user|group> meta set <option> <value> [server] [world]`
+
+### PermissionsEx
+
+`/pex user/group <user|group> option <option> <value> [--context server-tag=<server>] [--context world=<world>]`
