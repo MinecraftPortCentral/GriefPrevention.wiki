@@ -28,7 +28,7 @@ it as a dependency in your `@Plugin` declaration.
         description = "The best addon to the greatest protection plugin ever conceived",
         authors = {"bloodshot"},
         dependencies = {
-                @Dependency(id = "griefprevention")
+            @Dependency(id = "griefprevention")
         })
 ```
 
@@ -50,8 +50,8 @@ public class MyAddon {
     }
     
     public static MyAddon getInstance() {
-    		return instance;
-    	}
+    	return instance;
+    }
     
     public GriefPreventionApi getGriefPrevention() {
     	return griefPrevention;
