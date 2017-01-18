@@ -11,7 +11,7 @@ This flag forces all claims to allow occupied pokeballs to collide with any mine
 This flag forces all claims to allow any pixelmon entity to collide with any pixelmon entity. Without that flag, pokeballs will pass through pixelmon entities such as trainer npcs.
 
 
-### Allow players to toss empty pokeballs
+#### Allow players to toss empty pokeballs
 
 * ```/cf projectile-impact-block pixelmon:pokeball minecraft:any true override```
 
@@ -26,7 +26,7 @@ This flag forces all claims to allow empty pokeballs to be spawned by players
 This flag forces pokeballs to be able to spawn itself as an item when it hits the ground.
 
 
-### Allow any pixelmon to spawn (Optional)
+#### Allow any pixelmon to spawn (Optional)
 
 * ```/cf entity-spawn pixelmon:any true override```
 
