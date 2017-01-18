@@ -32,5 +32,5 @@ This flag forces pokeballs to be able to spawn itself as an item when it hits th
 
 This flag allows any pixelmon to spawn in all claims of the type you are in. Only use this flag if you need it.
 
-
+###
 Note: If you do not want to force allow in all claims, remove override argument at end.
