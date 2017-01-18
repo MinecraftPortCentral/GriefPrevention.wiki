@@ -17,7 +17,7 @@ This flag forces all claims to allow empty pokeballs to collide/impact with any 
 * ```/cf entity-spawn minecraft:player pixelmon:pokeball true override```
 This flag forces all claims to allow empty pokeballs to be spawned by players
 
-*```/cf item-spawn pixelmon:pokeball pixelmon:any true override```
+* ```/cf item-spawn pixelmon:pokeball pixelmon:any true override```
 This flag forces pokeballs to be able to spawn itself as an item when it hits the ground.
 
 
