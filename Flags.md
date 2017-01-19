@@ -19,7 +19,7 @@ Using `/cf` Provides you a UI to edit the default flags for the claim you are in
 | --------- | ----------- |
 | `<flag>` | The action or event to manage [`flag`](#available-flags) |
 | `[source]` | What triggers the flag ie. `minecraft:player`, these can be skipped if no source will be used |
-| `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard. |
+| `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard. Note: If you specify a source you cannot use `any` and a modid MUST be specified. |
 | `<value>` | Whether to allow, deny or remove the flag `false|undefined|true`, instead of `undefined` you can use `0` |
 | `[context]`| Optional current options:<br>`override` will apply it to all claims of that type<br>`default` will set as default for type you're standing in so all newly created claims will get that flag | 
 
