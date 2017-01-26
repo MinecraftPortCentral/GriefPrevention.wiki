@@ -12,7 +12,7 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 | griefprevention.user.claim.command.abandon-all | Allows to abandon all claims |
 | griefprevention.user.claim.command.abandon-top-level | Allows to abandon a claim and all its subdivisions |
 | griefprevention.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
-| griefprevention.user.claim.command.list | Allows to list player claims |
+| griefprevention.user.claim.command.list.base | Allows to list player claims |
 | griefprevention.user.claim.command.basic-mode | Allows to use basic claim shovel mode |
 | griefprevention.user.claim.command.give.book | Allows players to get a manual about claiming |
 | griefprevention.user.claim.command.give.pet | Allows a player to give away a pet they tamed |
