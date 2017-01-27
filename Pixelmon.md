@@ -28,11 +28,11 @@ This flag forces pokeballs to be able to spawn itself as an item when it hits th
 
 #### Allow players to interact with Pixelmon NPCs
 
-* ```/cf interact-entity-secondary pixelmon:any true
+* ```/cf interact-entity-secondary pixelmon:any true```
 
 This flag allows players to interact with all Pixelmon NPCs, with the exception of traders.
 
-* ```/cf interact-entity-secondary pixelmon:trader true
+* ```/cf interact-entity-secondary pixelmon:trader true```
 
 This flag allows players to interact with Pixelmon traders.
 
