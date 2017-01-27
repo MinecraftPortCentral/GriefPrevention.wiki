@@ -1,3 +1,7 @@
+Options are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.
+
+## Options Overview
+
 Option                                           | Default Value | Description | 
 -------------------------------------------------|---------------|--------------
 ```griefprevention.abandon-return-ratio```       |   1.0         | The portion of claim blocks returned to a player when a claim is abandoned.
@@ -10,7 +14,7 @@ Option                                           | Default Value | Description |
 
 Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
 
-## Command Examples
+## Examples for different permission plugins
 
 ### LuckPerms
 
