@@ -26,6 +26,17 @@ This flag forces all claims to allow empty pokeballs to be spawned by players
 This flag forces pokeballs to be able to spawn itself as an item when it hits the ground.
 
 
+#### Allow players to interact with Pixelmon NPCs
+
+* ```/cf interact-entity-secondary pixelmon:any true
+
+This flag allows players to interact with all Pixelmon NPCs, with the exception of traders.
+
+* ```/cf interact-entity-secondary pixelmon:trader true
+
+This flag allows players to interact with Pixelmon traders.
+
+
 #### Allow any pixelmon to spawn (Optional)
 
 * ```/cf entity-spawn pixelmon:any true override```
