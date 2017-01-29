@@ -19,6 +19,8 @@ Arguments Key: \<required\> [optional]
 * [/inheritpermissions](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#inheritpermissions)
 * [/claimlist [\<player\> [world]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimlist-player-world)
 * [/claiminfo [id]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claiminfo-id)
+* [/claimsetspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsetspawn)
+* [/claimspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimspawn)
 * [/claimsubdivide](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsubdivide)
 * [/claimtransfer [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimtransfer-player)
 * [/givepet cancel|\<player\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#givepet-cancelplayer)
@@ -156,6 +158,18 @@ ___
 **Aliases**: `claimsinfo`
 
 Gets information about a claim you are standing in or by claim id.
+
+___
+#### `/claimsetspawn`
+**Aliases**: `claimsetspawn`
+
+Sets the spawn of your claim to the location you are standing in.
+
+___
+#### `/claimspawn`
+**Aliases**: `claimspawn`
+
+Teleports you to claim spawn, if available.
 
 ___
 #### `/claimsubdivide`
