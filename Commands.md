@@ -40,6 +40,7 @@ Arguments Key: \<required\> [optional]
 * [/permissiontrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
 * [/containertrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
 * [/trust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
+* [/trustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
 * [/untrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
 * [/untrustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
 * [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustlist)
@@ -243,6 +244,12 @@ ___
 **Aliases**: `t`
 
 Grants a player edit access to your claim(s)
+
+___
+#### `/trustall <player>|<group>`
+**Aliases**: `ta`
+
+Grants player's access to all your claims
 
 ___
 #### `/untrust <player>|<group>`
