@@ -23,6 +23,8 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 | griefprevention.user.claim.command.name | Allows to set a claimname |
 | griefprevention.user.claim.command.farewell | Allows to set a claim farewell |
 | griefprevention.user.claim.command.greeting | Allows to set a claim greeting |
+| griefprevention.user.claim.command.set-spawn | Allows to set claim spawn |
+| griefprevention.user.claim.command.spawn | Allows to use claim spawn |
 | griefprevention.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
 | griefprevention.user.claim.command.transfer | Allows to transfer own claims |
 | griefprevention.user.claim.command.buy-blocks | Allows to buy claimblocks (needs economy plugin) |
