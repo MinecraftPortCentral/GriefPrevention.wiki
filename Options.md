@@ -11,6 +11,9 @@ Option                                           | Default Value | Description |
 ```griefprevention.max-accrued-claim-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks.
 ```griefprevention.chest-claim-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefprevention.player-claim-expiration```    |   14          | Number of days of inactivity before an unused claim will be deleted.
+```griefprevention.max-claim-size-x```    |   0          | The max size in blocks that the x-axis can be.
+```griefprevention.max-claim-size-y```    |   0          | The max size in blocks that the y-axis can be.
+```griefprevention.max-claim-size-z```    |   0          | The max size in blocks that the z-axis can be.
 
 Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
 
