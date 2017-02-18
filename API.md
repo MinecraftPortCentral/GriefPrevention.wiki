@@ -5,7 +5,7 @@ You will be expected to have at least basic knowledge of developing Java plugins
 If you are new to Sponge API more information can be found on the [Sponge Docs](https://docs.spongepowered.org/master/en-GB/plugin/index.html).
 
 ## Gradle
-Sponge and Forge developers should be failure with Gradle and it's use in plugin/mod development.
+Sponge and Forge developers should be familiar with Gradle and it's use in plugin/mod development.
 
 ### build.gradle - Dependencies 
 Below is an example of the dependencies block of your build.gradle that targets the original release of the GP API.
