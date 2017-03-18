@@ -37,13 +37,13 @@ ___
 Edits flags, can apply to claim types or specific claims.
 
 ___
-#### `/claimflaggroup <group> [<flag> [<source>] <target> <value> [context]]`
+#### `/claimflaggroup <group> [<flag> [<source>] <target> <value>]`
 **Aliases**: `cfg`
 
 Edits flags that apply to a group.
 
 ___
-#### `/claimflagplayer <player> [<flag> [<source>] <target> <value> [context]]`
+#### `/claimflagplayer <player> [<flag> [<source>] <target> <value>]`
 **Aliases**: `cfp`
 
 Edits flags that apply to a player.
