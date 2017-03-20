@@ -8,7 +8,7 @@
 
 #### Allow players to toss occupied Pokeballs and spawn their Pixelmon.
 
-* ```/cf projectile-impact-block pixelmon:occupiedpokeball any true override```
+* ```/cf projectile-impact-block pixelmon:occupiedpokeball any true override```*
 
 This flag forces to allow occupied Pokeballs to collide with any type of block. Without this flag, pokeballs will pass through blocks.
 
