@@ -14,7 +14,7 @@ This flag forces to allow occupied Pokeballs to collide with any type of block. 
 
 ### Note. To specify only a certain type of block to allow Pixelmon to be spawned from a player, use the following command example.
 
-*```/cf projectile-impact-block pixelmon:occupiedpokeball minecraft:stone true override```
+* ```/cf projectile-impact-block pixelmon:occupiedpokeball minecraft:stone true override```
 
 #### Allow players to toss empty Pokeballs
 
@@ -56,7 +56,7 @@ This flag allows players to interact with Pixelmon traders.
 
 ### Note. To deny the Spawning of a Pixelmon Npc, use this command example.
 
-*```/cf entity-spawn pixelmon:trader false override
+* ```/cf entity-spawn pixelmon:trader false override```
 
 #### Allow any Pixelmon to spawn (Optional)
 
