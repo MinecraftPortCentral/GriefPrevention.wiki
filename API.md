@@ -8,11 +8,11 @@ If you are new to Sponge API more information can be found on the [Sponge Docs](
 Sponge and Forge developers should be familiar with Gradle and it's use in plugin/mod development.
 
 ### build.gradle - Dependencies 
-Below is an example of the dependencies block of your build.gradle that targets the original release of the GP API.
+Below is an example of the dependencies block of your build.gradle that targets the GP API v0.3.
 ```
 dependencies {
-    compile ("org.spongepowered:spongeapi:5.0.0")
-    compile ("me.ryanhamshire:griefprevention:1.10.2-2.3.0.207")
+    compile('org.spongepowered:spongeapi:5.1.0')
+    compile('me.ryanhamshire:griefprevention:1.10.2-2.3.1.288:api')
 }
 ```
 
