@@ -40,6 +40,7 @@ import me.ryanhamshire.griefprevention.api.GriefPreventionApi;
 import org.spongepowered.api.event.game.state.GamePostInitializationEvent;
 
 public class MyAddon {
+
     private static MyAddon instance;
     private static GriefPreventionApi griefPrevention;
 
@@ -69,6 +70,7 @@ import me.ryanhamshire.griefprevention.api.claim.ClaimResultType;
 import me.ryanhamshire.griefprevention.api.claim.ClaimType;
 
 public class MyClaimMaker {
+
     public static final MyAddon INSTANCE = MyAddon.getInstance();
     public static final GriefPreventionApi GP_INSTANCE = INSTANCE.getGriefPrevention();
     
