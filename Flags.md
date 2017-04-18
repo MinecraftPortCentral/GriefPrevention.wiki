@@ -127,4 +127,4 @@ All Info provided inside () will be one of the examples.
 - **projectile-impact-entity**[<sup>1</sup>](#note1) - Use to manage a projectile hitting a entity (When an arrow hits a Pixelmon|Mobs)
 
 ### Notes
-<a name="note1"><sup>1</sup></a> Entity types (`minecraft:monster|aquatic|ambient|animal`) are also supported
+<a name="note1"><sup>1</sup></a> Entity type (`modid:monster|aquatic|ambient|animal`) may also be used to target all entities of that type from a specific mod.
