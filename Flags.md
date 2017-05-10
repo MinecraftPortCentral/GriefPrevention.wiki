@@ -103,7 +103,7 @@ All Info provided inside () will be one of the examples.
 - **entity-damage**[<sup>1</sup>](#note1) - Use to manage damage taken by entities (A Zombie hurting Random Player)
 - **entity-fall**[<sup>1</sup>](#note1) - Use to manage fall damage taken by entities (A player falling 10 blocks and hitting the ground)
 - **entity-riding**[<sup>1</sup>](#note1) - Use to manage riding of entities (Riding Horses,Pixelmon,Boats,etc)
-- **entity-spawn**[<sup>1</sup>](#note1) - Use to manage entity spawning (Being able to use spawn eggs or Chicken eggs)
+- **entity-spawn**[<sup>1</sup>](#note1) - Use to manage entity spawning (This includes any spawn into the world including chunk spawns.)
 - **entity-teleport-from**[<sup>1</sup>](#note1) - Use to manage entity teleporting from claim (An Enderman teleporting from inside the claim)
 - **entity-teleport-to**[<sup>1</sup>](#note1) - Use to manage entity teleporting inside claim (An Enderman teleporting to inside the claim)
 - **exit-claim** - Use to manage exiting claims (Not allowing Random Player to walk out of claim)
