@@ -92,7 +92,7 @@ To prevent pixelmon's command '/shop select' from being run, in the chunk you ar
 ## Available Flags
 All Info provided inside () will be one of the examples.
 
-**_The most current list will always be available [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/master/src/me/ryanhamshire/griefprevention/GPFlags.java)._**
+**_The most current list will always be available [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/master/src/main/java/me/ryanhamshire/griefprevention/GPFlags.java)._**
 - **block-break** - Use to manage block breaking (Allowing to break a Dirt Block)
 - **block-place** - Use to manage block placing (Allowing to place a Dirt Block)
 - **command-execute** - Use to manage execution of commands (Doing /msg inside claim)
