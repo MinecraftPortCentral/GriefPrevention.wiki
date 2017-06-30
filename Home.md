@@ -6,7 +6,8 @@
 * [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefPrevention related talk.
 
 A definitive all-in-one solution for protecting your servers and worlds against griefers, trolls, bullies or malicious players.
-It works out of the box and fully integrates with your permission plugin, although we strongly recommend the latest version of [LuckPerms](https://ci.lucko.me/job/LuckPerms/) due to some bugs with other plugins. Permission plugins such as PEX and PM currently do not handle the default user priority with transient permissions properly which means default GP permissions won't work properly. Until this is resolved, we strongly recommend using LuckPerms.
+It works out of the box and fully integrates with your permission plugin, although we strongly recommend the latest version of [LuckPerms](https://ci.lucko.me/job/LuckPerms/) due to some bugs with other plugins. 
+Note: PermissionEx is NOT supported as it is a dead plugin.
 
 It has an intuitive user interface for modifying flags and for administering claims, which is easy to read and easy to modify.
 
