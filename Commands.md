@@ -118,11 +118,11 @@ Gives a player a manual about claiming land.
 ___
 #### `/claimfarewell <"message">`
 Sets the farewell message of your claim
-
+To unset, `/claimfarewell ""`
 ___
 #### `/claimgreeting <"message">`
 Sets the greeting message of your claim
-
+To unset, `/claimgreeting ""`
 ___
 #### `/buyclaimblocks [numberOfBlocks]`
 **Aliases**: `buyclaim`
