@@ -8,6 +8,7 @@ Arguments Key: \<required\> [optional]
 * [/abandonallclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonallclaims)
 * [/abandontopclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandontopclaim)
 * [/basicclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#basicclaims)
+* [/claim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claim)
 * [/claimbook [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
 * [/claimfarewell \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
 * [/claimgreeting \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
@@ -101,6 +102,11 @@ ___
 **Aliases**: `bc`
 
 Switches the shovel tool back to basic claims mode.
+
+___
+#### `/claim`
+Claims a selection made in WorldEdit.
+Note: This command will not work unless the server has WorldEdit.
 
 ___
 #### `/claimbook [player]`
