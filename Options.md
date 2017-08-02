@@ -33,7 +33,3 @@ Note: Options are only set once during server startup. If you change it after st
 ### LuckPerms
 
 `/lp user/group <user|group> meta set <option> <value> [server] [world]`
-
-### PermissionsEx
-
-`/pex user/group <user|group> option <option> <value> [--context server-tag=<server>] [--context world=<world>]`
