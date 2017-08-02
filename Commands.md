@@ -11,7 +11,7 @@ Arguments Key: \<required\> [optional]
 * [/claimbook [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
 * [/claimfarewell \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
 * [/claimgreeting \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
-* [/claimbuy (https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbuy)
+* [/claimbuy] (https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbuy)
 * [/claimsell \<price\>] (https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsell-price)
 * [/buyclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
 * [/sellclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
