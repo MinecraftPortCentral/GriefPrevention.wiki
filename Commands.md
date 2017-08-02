@@ -61,7 +61,7 @@ Arguments Key: \<required\> [optional]
 * [/restorenatureaggressive](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenatureaggressive)
 * [/restorenaturefill [radius]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenaturefill-radius)
 * [/unlockdrops](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unlockdrops)
-* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-player-verboseverbose)
+* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-on-off-record-paste-player)
 * [/gpreload](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpreload)
 
 ### Chat
