@@ -11,6 +11,8 @@ Arguments Key: \<required\> [optional]
 * [/claimbook [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
 * [/claimfarewell \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
 * [/claimgreeting \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
+* [/claimbuy (https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbuy)
+* [/claimsell \<price\>] (https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsell-price)
 * [/buyclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
 * [/sellclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
 * [/cuboid](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#cuboid)
@@ -114,6 +116,16 @@ ___
 Sets the greeting message of your claim
 
 To unset, `/claimgreeting ""`
+___
+#### `/claimbuy`
+
+View a list of claims for sale. Click [Buy] to purchase.
+
+___
+#### `/claimsell [price]`
+
+Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
+
 ___
 #### `/buyclaimblocks [numberOfBlocks]`
 **Aliases**: `buyclaim`
