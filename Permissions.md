@@ -5,7 +5,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 
 The recommended permission plugin is [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274), but it will also work with other ones like [PermissionsEX](https://forums.spongepowered.org/t/permissionsex-v2-0-api-5/6198).
 
-#IMPORTANT
+# IMPORTANT
 If you alter any admin permissions while in-game, make sure you run /gpreload as GP caches various permissions for performance gains.
 
 # Claims
