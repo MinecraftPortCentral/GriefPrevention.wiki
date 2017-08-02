@@ -6,17 +6,15 @@ Arguments Key: \<required\> [optional]
 
 * [/abandonclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonclaim)
 * [/abandonallclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandonallclaims)
-* [/abandontoplevelclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandontoplevelclaim)
-* [/banitem [item]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#banitem-item)
-* [/unbanitem [item]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unbanitem-item)
+* [/abandontopclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#abandontopclaim)
 * [/basicclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#basicclaims)
 * [/claimbook [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimbook-player)
 * [/claimfarewell \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimfarewell-message)
 * [/claimgreeting \<"message"\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimgreeting-message)
 * [/buyclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#buyclaimblocks-numberofblocks)
 * [/sellclaimblocks [numberOfBlocks]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#sellclaimblocks-numberofblocks)
-* [/cuboidclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#cuboidclaims)
-* [/inheritpermissions](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#inheritpermissions)
+* [/cuboid](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#cuboid)
+* [/inherit](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#inherit)
 * [/claimlist [\<player\> [world]]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimlist-player-world)
 * [/claiminfo [id]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claiminfo-id)
 * [/claimsetspawn](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimsetspawn)
@@ -26,7 +24,6 @@ Arguments Key: \<required\> [optional]
 * [/givepet cancel|\<player\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#givepet-cancelplayer)
 * [/claimname ["name"]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimname-name)
 * [/playerinfo \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#playerinfo-player-worldplayerworld)
-* [/siege \<player\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#siege-player)
 
 ### Flags
 
@@ -64,7 +61,7 @@ Arguments Key: \<required\> [optional]
 * [/restorenatureaggressive](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenatureaggressive)
 * [/restorenaturefill [radius]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#restorenaturefill-radius)
 * [/unlockdrops](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#unlockdrops)
-* [/gpdebug \<player\> \<verbose\>|[\<verbose\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-player-verboseverbose)
+* [/gpdebug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpdebug-player-verboseverbose)
 * [/gpreload](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#gpreload)
 
 ### Chat
@@ -94,16 +91,8 @@ ___
 Abandons ALL your claims
 
 ___
-#### `/abandontoplevelclaim`
+#### `/abandontopclaim`
 Abandons a claim and all its subdivisions
-
-___
-#### `/banitem [item]`
-Bans the specified item id or item in hand if no id is specified.
-
-___
-#### `/unbanitem [item]`
-Unbans the specified item id or item in hand if no id is specified.
 
 ___
 #### `/basicclaims`
@@ -138,14 +127,14 @@ ___
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `/cuboidclaims`
-**Aliases**: `cuboid`
+#### `/cuboid`
+**Aliases**: `cuboidclaims`
 
-Toggles cuboid claims mode.
+Toggles 3D cuboid claims mode.
 
 ___
-#### `/inheritpermissions`
-**Aliases**: `inherit`
+#### `/inherit`
+**Aliases**: `inheritpermissions`
 
 Toggles subdivision inherit mode
 
@@ -196,10 +185,6 @@ Sets the name of your claim
 ___
 #### `/playerinfo <player> <world>|<player>|[<world>]`
 Gets information about a player
-
-___
-#### `/siege <player>`
-Initiates a siege versus another player
 
 
 ### Flags
@@ -371,7 +356,7 @@ ___
 Allows other players to pick up the items you dropped when you died
 
 ___
-#### `/gpdebug <player> <verbose>|[<verbose>]`
+#### `/gpdebug <on>|<off>|<record>|<paste> [<player>]`
 Toggles debug
 
 ___
