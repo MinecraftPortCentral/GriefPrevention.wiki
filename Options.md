@@ -6,12 +6,12 @@ Option                                           | Default Value | Description |
 -------------------------------------------------|---------------|--------------
 ```griefprevention.abandon-return-ratio-basic```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
 ```griefprevention.abandon-return-ratio-town```       |   1.0         | The portion of town claim blocks returned to a player when a town claim is abandoned.
-```griefprevention.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 10 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
+```griefprevention.blocks-accrued-per-hour```    |   30720         | Blocks earned per hour. By default, each 'active' player should receive 10 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
 ```griefprevention.create-claim-limit-basic```         |   20           | Maximum number of basic claims per player. (0 = unlimited)
 ```griefprevention.create-claim-limit-town```         |   1           | Maximum number of town claims per player. (0 = unlimited)
 ```griefprevention.create-claim-limit-subdivision```         |   10           | Maximum number of subdivisions per player. (0 = unlimited)
-```griefprevention.initial-claim-blocks```       |   100         | The number of claim blocks a new player starts with.
-```griefprevention.max-accrued-claim-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks.
+```griefprevention.initial-claim-blocks```       |   25600         | The number of claim blocks a new player starts with.
+```griefprevention.max-accrued-claim-blocks```   |   20480000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks.
 ```griefprevention.claim-expiration-chest```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefprevention.claim-expiration-basic```    |   14          | Number of days of inactivity before a basic claim will be deleted.
 ```griefprevention.claim-expiration-town```     |   14           | Number of days of inactivity before a town claim will be deleted.
