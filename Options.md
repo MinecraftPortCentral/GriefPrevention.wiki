@@ -16,15 +16,15 @@ Option                                           | Default Value | Description |
 ```griefprevention.claim-expiration-basic```    |   14          | Number of days of inactivity before a basic claim will be deleted.
 ```griefprevention.claim-expiration-town```     |   14           | Number of days of inactivity before a town claim will be deleted.
 ```griefprevention.claim-expiration-subdivision```     |   14           | Number of days of inactivity before a subdivision claim will be deleted.
-```griefprevention.max-claim-size-basic-x```    |   0          | The max size in blocks that the x-axis can be.
-```griefprevention.max-claim-size-basic-y```    |   0          | The max size in blocks that the y-axis can be.
-```griefprevention.max-claim-size-basic-z```    |   0          | The max size in blocks that the z-axis can be.
-```griefprevention.max-claim-size-town-x```    |   0          | The max size in blocks that the x-axis can be.
-```griefprevention.max-claim-size-town-y```    |   0          | The max size in blocks that the y-axis can be.
-```griefprevention.max-claim-size-town-z```    |   0          | The max size in blocks that the z-axis can be.
-```griefprevention.max-claim-size-subdivision-x```    |   0          | The max size in blocks that the x-axis can be.
-```griefprevention.max-claim-size-subdivision-y```    |   0          | The max size in blocks that the y-axis can be.
-```griefprevention.max-claim-size-subdivision-z```    |   0          | The max size in blocks that the z-axis can be.
+```griefprevention.max-claim-size-basic-x```    |   500          | The max size in blocks that the x-axis can be.
+```griefprevention.max-claim-size-basic-y```    |   256          | The max size in blocks that the y-axis can be.
+```griefprevention.max-claim-size-basic-z```    |   500          | The max size in blocks that the z-axis can be.
+```griefprevention.max-claim-size-town-x```    |   1000          | The max size in blocks that the x-axis can be.
+```griefprevention.max-claim-size-town-y```    |   256          | The max size in blocks that the y-axis can be.
+```griefprevention.max-claim-size-town-z```    |   1000          | The max size in blocks that the z-axis can be.
+```griefprevention.max-claim-size-subdivision-x```    |   250          | The max size in blocks that the x-axis can be.
+```griefprevention.max-claim-size-subdivision-y```    |   256          | The max size in blocks that the y-axis can be.
+```griefprevention.max-claim-size-subdivision-z```    |   250          | The max size in blocks that the z-axis can be.
 
 Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
 
