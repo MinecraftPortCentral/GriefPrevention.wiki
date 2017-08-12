@@ -9,7 +9,7 @@
 
 ### Installation
 
-Grab the latest GriefPrevention jar from our [official download page](files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your severs mods folder.
+Grab the latest GriefPrevention jar from our [official download page](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your severs mods folder.
 
 Now start your server once to generate all configuration files, to check if GriefPrevention was loaded sucessfully you can type `/sponge plugins`. Next shut down your server and start configuring your server.
 
