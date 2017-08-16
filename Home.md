@@ -18,6 +18,8 @@ recommended default is 256, however you may set it to whatever you
 please. Setting the value to 0 will reset all claimblock accrual data.
 The migrator will only run once as it flags each data file it changes.
 
+If you need to run the migrator again, restore your playerdata to what it was BEFORE migration. Attempting to run the migrator a second time without doing this will do nothing as each playerdata file is flagged that it has been migrated.
+
 
 # GriefPrevention Wiki
 *For SpongePowered servers. Based on, but different from the Bukkit version of the same name.*
