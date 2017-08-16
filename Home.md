@@ -1,3 +1,24 @@
+# IMPORTANT - Before upgrading to 4.0.0+ READ
+
+This is a MAJOR update and it is highly suggested to make a full backup
+of all your data before upgrading. You've been warned!
+
+This new update alters how change blocks are counted in order to balance
+the 3D claiming system. The following has changed :
+*  Each block now costs 1 claim block.
+*  Y is now factored into claim block cost.
+*  2D claims must be between bedrock to sky.
+*  Any claim between bedrock and sky is 3D.
+*  A 2D chunk claim costs 65,536 blocks instead of 256 since Y is always counted.
+
+In order to migrate your existing claimblock playerdata, edit GP's global config
+and under the playerdata category, set 'migration-town-block-rate' to a
+value you want each claim block total to be multiplied with. The
+recommended default is 256, however you may set it to whatever you
+please. Setting the value to 0 will reset all claimblock accrual data.
+The migrator will only run once as it flags each data file it changes.
+
+
 # GriefPrevention Wiki
 *For SpongePowered servers. Based on, but different from the Bukkit version of the same name.*
 
