@@ -9,6 +9,7 @@
 
 ### Advanced Usage
 * [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
+* [**Debugging**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Debugging)
 * [**Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
