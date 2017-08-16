@@ -96,12 +96,14 @@ To prevent pixelmon's command '/shop select' from being run, in the chunk you ar
 To prevent a specific item to be right-clicked on an entity.
 
 `/cf interact-entity-secondary item_id entity_id value [override]`
+
 Note: Use `interact-entity-primary` for left-click
 
 ### Example 7
 To prevent a specific item to be right-clicked on a block.
 
 `/cf interact-block-secondary item_id block_id value [override]`
+
 Note: Use `interact-block-primary` for left-click
 
 ## Available Flags
