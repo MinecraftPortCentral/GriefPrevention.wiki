@@ -92,6 +92,17 @@ To prevent pixelmon's command '/shop select' from being run, in the chunk you ar
 
 `/cf command-execute pixelmon:shop[select] false`
 
+### Example 6
+To prevent a specific item to be right-clicked on an entity.
+
+`/cf interact-entity-secondary item_id entity_id value [override]`
+
+### Example 7
+To prevent a specific item to be right-clicked on a blokc.
+
+`/cf interact-block-secondary item_id block_id value [override]`
+
+
 ## Available Flags
 All Info provided inside () will be one of the examples.
 
