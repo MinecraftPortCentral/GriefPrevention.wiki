@@ -98,7 +98,7 @@ To prevent a specific item to be right-clicked on an entity.
 `/cf interact-entity-secondary item_id entity_id value [override]`
 
 ### Example 7
-To prevent a specific item to be right-clicked on a blokc.
+To prevent a specific item to be right-clicked on a block.
 
 `/cf interact-block-secondary item_id block_id value [override]`
 
