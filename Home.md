@@ -9,7 +9,7 @@ the 3D claiming system. The following has changed :
 *  Y is now factored into claim block cost.
 *  2D claims must be between bedrock to sky.
 *  Any claim between bedrock and sky is 3D.
-*  A 2D chunk claim costs 65,536 blocks instead of 256 since Y is always counted.
+*  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
 
 In order to migrate your existing claimblock playerdata, edit GP's global config
 and under the playerdata category, set 'migration-town-block-rate' to a
