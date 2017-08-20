@@ -36,6 +36,11 @@ Arguments Key: \<required\> [optional]
 * [/claimflagplayer \<player\> \<flag\> \<source\> \<target\> \<value\> | \<target\> \<value\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagplayer-player-flag-source-target-value--target-value)
 * [/claimflagreset](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimflagreset)
 
+### Options
+* [/claimoption [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoption-option-value)
+* [/claimoptiongroup \<group\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptiongroup-group-option-value)
+* [/claimoptionplayer \<player\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptionplayer-player-option-value)
+
 ### Trust
 
 * [/accesstrust \<player\> \<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
@@ -236,6 +241,26 @@ ___
 **Aliases**: `cfr`
 
 Resets a claim to flag defaults.
+
+
+### Options
+___
+#### `/claimoption [<option> <value>]`
+**Aliases**: `co`
+
+Gets/Sets options in the claim you are standing in.
+
+___
+#### `/claimoptiongroup <group> [<option> <value>]`
+**Aliases**: `cog`
+
+Gets/Sets options for a group in claim you are standing in.
+
+___
+#### `/claimoptionplayer <player> [<option> <value>]`
+**Aliases**: `cop`
+
+Gets/Sets options for a player in claim you are standing in.
 
 
 ### Trust
