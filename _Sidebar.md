@@ -15,7 +15,7 @@
 * [**Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options)
 * [**Claiminfo**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claiminfo)
 * [**Trust System**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Trust-System)
-* [**WECUI Visuals**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/WECUI-(Improved-Visuals)
+* [**WECUI Visuals**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/WECUI-(Improved-Visuals))
 
 ### Modspecifics
 * [**Pixelmon**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Pixelmon)
