@@ -6,7 +6,7 @@ Option                                           | Default Value | Description |
 -------------------------------------------------|---------------|--------------
 ```griefprevention.abandon-return-ratio-basic```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
 ```griefprevention.abandon-return-ratio-town```       |   1.0         | The portion of town claim blocks returned to a player when a town claim is abandoned.
-```griefprevention.blocks-accrued-per-hour```    |   30720         | Blocks earned per hour. By default, each 'active' player should receive 10 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
+```griefprevention.blocks-accrued-per-hour```    |   30720         | Blocks earned per hour. By default, each 'active' player should receive 1536 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery.
 ```griefprevention.claim-create-mode```    | 0 | The default claiming mode set for players on login. (0 = 2D, 1 = 3D)
 ```griefprevention.create-claim-limit-basic```         |   20           | Maximum number of basic claims per player. (0 = unlimited)
 ```griefprevention.create-claim-limit-town```         |   1           | Maximum number of town claims per player. (0 = unlimited)
