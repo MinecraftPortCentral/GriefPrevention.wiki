@@ -8,8 +8,8 @@ If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migra
 
 This new update adds support for 3D claiming. If you want to allow users to create 3D claims in wilderness, set 'wilderness-cuboids' to true in global config. This will alter how change blocks are counted in order to balance
 the 3D claiming system. The following will be changed if enabled :
-*  Each block now costs 1 claim block.
-*  Y is now factored into claim block cost.
+*  Each block will cost 1 claim block.
+*  Y will be factored into claim block cost.
 *  2D claims must be between bedrock to sky.
 *  Any claim between bedrock and sky is 3D.
 *  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
