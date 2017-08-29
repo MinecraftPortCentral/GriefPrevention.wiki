@@ -3,7 +3,7 @@
 This is a MAJOR update and it is highly suggested to make a full backup
 of all your data before upgrading. You've been warned!
 
-If you are upgrading from pre 4.0.0 and do not want to add 3D claiming support to users in wilderness, then skip below.
+If you are upgrading from pre 4.0.0 and do not want to add 3D claiming support to users in wilderness, then make sure 'wilderness-cuboids' is set to false in global config and skip below.
 If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migration-2d-rate' to same value you set during 4.0.0 upgrade.
 
 This new update adds support for 3D claiming. If you want to allow users to create 3D claims in wilderness, set 'wilderness-cuboids' to true in global config. This will alter how change blocks are counted in order to balance
