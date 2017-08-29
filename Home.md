@@ -3,8 +3,11 @@
 This is a MAJOR update and it is highly suggested to make a full backup
 of all your data before upgrading. You've been warned!
 
-This new update alters how change blocks are counted in order to balance
-the 3D claiming system. The following has changed :
+If you are upgrading from pre 4.0.0 and do not want to add 3D claiming support to users in wilderness, then skip below.
+If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migration-2d-rate' to same value you set during 4.0.0 upgrade.
+
+This new update adds support for 3D claiming. If you want to allow users to create 3D claims in wilderness, set 'wilderness-cuboids' to true in global config. This will alter how change blocks are counted in order to balance
+the 3D claiming system. The following will be changed if enabled :
 *  Each block now costs 1 claim block.
 *  Y is now factored into claim block cost.
 *  2D claims must be between bedrock to sky.
@@ -12,7 +15,7 @@ the 3D claiming system. The following has changed :
 *  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
 
 In order to migrate your existing claimblock playerdata, edit GP's global config
-and under the playerdata category, set 'migration-town-block-rate' to a
+and under the playerdata category, set 'migration-3d-rate' to a
 value you want each claim block total to be multiplied with. The
 recommended default is 256, however you may set it to whatever you
 please. Setting the value to 0 will reset all claimblock accrual data.
