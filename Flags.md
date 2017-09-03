@@ -131,6 +131,7 @@ All Info provided inside () will be one of the examples.
 - **interact-entity-primary**[<sup>1</sup>](#note1) - Use to manage left-click interaction with entities (Hitting a Chicken to deal damage)
 - **interact-entity-secondary**[<sup>1</sup>](#note1) - Use to manage right-click interaction with entities (Feeding seeds to Chicken)
 - **interact-inventory** - Use to manage interaction with inventories (Being able to open Chest)
+- **interact-inventory-click** - Use to manage interaction when clicking slots in inventory. (Used to block crafting)
 - **interact-item-primary** - Use to manage left-click interaction with items ()
 - **interact-item-secondary** - Use to manage right-click interaction with items ()
 - **item-drop** - Use to manage Players dropping items (Random Player not being able to drop a dirt block)
