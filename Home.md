@@ -3,15 +3,14 @@
 This is a MAJOR update and it is highly suggested to make a full backup
 of all your data before upgrading. You've been warned!
 
-If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'wilderness-cuboids' is set to false in global config. This will still support 3D claims under 2D claims.
+If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'claim-block-system' is set to 'AREA' in global config.
 
-If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migration-2d-rate' to same value you set during 4.0.0 upgrade.
+If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
 
 # MIGRATION - Optional
-If you absolutely want to enable wilderness-cuboids then understand it requires a complete change of how claimblocks are handled by calculating height into claimblocks in order to balance creating a 3D claim with no parent in the wilderness. This is so if a player creates both a 10x10x10 claim and 10x10x256 claim they do not pay the same cost. Make sure to properly test before rolling out this change into production.
+If you absolutely want to use the VOLUME claimblock system then understand it requires a complete change of how claimblocks are handled by calculating height into claimblocks in order to balance creating a 3D claim with no parent in the wilderness. This is so if a player creates both a 10x10x10 claim and 10x10x256 claim they do not pay the same cost. Make sure to properly test before rolling out this change into production.
 
-This new update adds support for 3D claiming. If you want to allow users to create 3D claims in wilderness, set 'wilderness-cuboids' to true in global config. This will alter how change blocks are counted in order to balance
-the 3D claiming system. The following will be changed if enabled :
+This new update adds support for 3D claiming by introducing the VOLUME system. The VOLUME system will alter how change blocks are counted in order to balance the 3D claiming system. The following will be changed if enabled :
 *  Each block will cost 1 claim block.
 *  Y will be factored into claim block cost.
 *  2D claims must be between bedrock to sky.
@@ -19,7 +18,7 @@ the 3D claiming system. The following will be changed if enabled :
 *  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
 
 In order to migrate your existing claimblock playerdata, edit GP's global config
-and under the playerdata category, set 'migration-3d-rate' to a
+and under the playerdata category, set 'migration-volume-rate' to a
 value you want each claim block total to be multiplied with. The
 recommended default is 256, however you may set it to whatever you
 please. Setting the value to 0 will reset all claimblock accrual data.
