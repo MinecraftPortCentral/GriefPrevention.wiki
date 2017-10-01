@@ -2,7 +2,7 @@
 
 ### Note: If you do not want to force allow in all claims, remove override argument at end.
 ### Note: Overrides effect all claims of the type your standing in. (Basic/Admin)
-### Note: For wilderness claim, do not use override at end since there can only be 1 wilderness claim per world.
+### Note: If override is used in wilderness, it affects ALL claim types server wide.
 
 *Stand in the claim type your wanting it to take effect in (Admin/Basic/Wilderness) and enter following commands*
 
