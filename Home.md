@@ -5,7 +5,7 @@ of all your data before upgrading. You've been warned!
 
 If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'claim-block-system' is set to 'AREA' in global config.
 
-If you are already on 4.0.0 and want to migrate from 3D to 2D system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
+If you are already on 4.0.0 and want to migrate from VOLUME to AREA system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
 
 # MIGRATION - Optional
 If you absolutely want to use the VOLUME claimblock system then understand it requires a complete change of how claimblocks are handled by calculating height into claimblocks in order to balance creating a 3D claim with no parent in the wilderness. This is so if a player creates both a 10x10x10 claim and 10x10x256 claim they do not pay the same cost. Make sure to properly test before rolling out this change into production.
