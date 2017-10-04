@@ -19,6 +19,9 @@ This new update adds support for 3D claiming by introducing the VOLUME system. T
 *  Any claim between bedrock and sky is 3D.
 *  A 2D chunk (16x16x256) claim costs 65,536 blocks instead of 256 since Y is always counted.
 
+There are 2 options for migrating to a new claim block system
+
+1. Migrating existing data
 In order to migrate your existing claimblock playerdata, edit GP's global config
 and under the playerdata category, set 'migration-volume-rate' to a
 value you want each claim block total to be multiplied with. The
@@ -28,6 +31,10 @@ The migrator will only run once as it flags each data file it changes.
 
 If you need to run the migrator again, set 'reset-migrations' to true in global config. Attempting to run the migrator a second time without doing this will do nothing as each playerdata file is flagged that it has been migrated.
 
+2. Resetting accrued block data
+This is the easiest method as it simply resets each player's accrued claim blocks to match what they own. To use this method, set 'reset-accrued-claim-blocks' to true in GP's global config. After server starts up, every player's accrued claim blocks should be exactly what they need for the claims they own.
+
+Note: Using this method also resets bonus claim blocks to 0. Backup if this is needed.
 
 # GriefPrevention Wiki
 *For SpongePowered servers. Based on, but different from the Bukkit version of the same name.*
