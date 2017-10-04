@@ -28,12 +28,10 @@ value you want each claim block total to be multiplied with. The
 recommended default is 256, however you may set it to whatever you
 please. Setting the value to 0 will reset all claimblock accrual data.
 The migrator will only run once as it flags each data file it changes.
-
 If you need to run the migrator again, set 'reset-migrations' to true in global config. Attempting to run the migrator a second time without doing this will do nothing as each playerdata file is flagged that it has been migrated.
 
 2. Resetting accrued block data
 This is the easiest method as it simply resets each player's accrued claim blocks to match what they own. To use this method, set 'reset-accrued-claim-blocks' to true in GP's global config. After server starts up, every player's accrued claim blocks should be exactly what they need for the claims they own.
-
 Note: Using this method also resets bonus claim blocks to 0. Backup if this is needed.
 
 # GriefPrevention Wiki
