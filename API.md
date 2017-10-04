@@ -41,6 +41,7 @@ import org.spongepowered.api.event.game.state.GamePostInitializationEvent;
 
 import java.util.Optional;
 
+/* Insert @Plugin annotation from above example */
 public class MyAddon {
 
     private static MyAddon instance;
