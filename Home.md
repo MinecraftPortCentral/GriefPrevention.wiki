@@ -7,6 +7,8 @@ If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and 
 
 If you are already on 4.0.0 and want to migrate from VOLUME to AREA system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
 
+If you want to reset all accrued claim block data for players, set 'reset-accrued-claim-blocks' to true. This will reset each player's accrued claim blocks to match the exact cost of all their claims owned. It will also reset all bonus claim blocks to 0 so take a backup of your config if you need to know what it was previously.
+
 # MIGRATION - Optional
 If you absolutely want to use the VOLUME claimblock system then understand it requires a complete change of how claimblocks are handled by calculating height into claimblocks in order to balance creating a 3D claim with no parent in the wilderness. This is so if a player creates both a 10x10x10 claim and 10x10x256 claim they do not pay the same cost. Make sure to properly test before rolling out this change into production.
 
