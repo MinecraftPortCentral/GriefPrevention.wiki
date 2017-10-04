@@ -5,14 +5,14 @@ You will be expected to have at least basic knowledge of developing Java plugins
 If you are new to Sponge API more information can be found on the [Sponge Docs](https://docs.spongepowered.org/master/en-GB/plugin/index.html).
 
 ## Gradle
-Sponge and Forge developers should be familiar with Gradle and it's use in plugin/mod development.
+Sponge and Forge developers should be familiar with Gradle and its use in plugin/mod development.
 
 ### build.gradle - Dependencies 
-Below is an example of the dependencies block of your build.gradle that targets the GP API v0.6.
+Below is an example of the dependencies block of your build.gradle that targets the GP API v0.8.
 ```
 dependencies {
     compile('org.spongepowered:spongeapi:5.1.0')
-    compile('me.ryanhamshire:griefprevention:1.10.2-4.0.0.379:api')
+    compile('me.ryanhamshire:griefprevention:1.10.2-4.0.1.451:api')
 }
 ```
 
@@ -28,7 +28,7 @@ it as a dependency in your `@Plugin` declaration.
         description = "The best addon to the greatest protection plugin ever conceived",
         authors = {"bloodshot"},
         dependencies = {
-            @Dependency(id = "griefprevention")
+            @Dependency(id = "griefprevention", version = "4.0.1")
         })
 ```
 
@@ -84,7 +84,7 @@ public class MyClaimMaker {
                                   .owner(owner)
                                   .build();
         // Return the Claim object from the result, if sucessful
-        return (claimResult.successful()) ? claimResult.getClaim() : Optional.empty();
+        return claimResult.successful() ? claimResult.getClaim() : Optional.empty();
     }
 }
 ```
