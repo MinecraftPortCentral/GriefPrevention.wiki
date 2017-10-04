@@ -9,7 +9,7 @@ Sponge and Forge developers should be familiar with Gradle and its use in plugin
 
 ### build.gradle - Dependencies 
 Below is an example of the dependencies block of your build.gradle that targets the GP API v0.8.
-```
+```java
 dependencies {
     compile('org.spongepowered:spongeapi:5.1.0')
     compile('me.ryanhamshire:griefprevention:1.10.2-4.0.1.451:api')
