@@ -3,7 +3,7 @@
 This is a MAJOR update and it is highly suggested to make a full backup
 of all your data before upgrading. You've been warned!
 
-If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'claim-block-system' is set to 'AREA' in global config.
+If you are upgrading from pre 4.0.0, It is HIGHLY recommended to skip below and make sure 'claim-block-system' is set to 'AREA' in global config. You will also need to enable the classic migrator in order to fix bad Y boundaries. You can find this option in GP's global config labeled 'classic'. Simply set this to true and all claims will be fixed on startup.
 
 If you are already on 4.0.0 and want to migrate from VOLUME to AREA system, set 'migration-area-rate' to same value you set during 4.0.0 upgrade.
 
