@@ -22,14 +22,15 @@ dependencies {
 If you are developing a plugin that will work with GriefPrevention, you must include 
 it as a dependency in your `@Plugin` declaration.
 ```java
-@Plugin(id = "gpapiexample",
-        name = "My GP Addon",
-        version = "1.0.0",
-        description = "The best addon to the greatest protection plugin ever conceived",
-        authors = {"bloodshot"},
-        dependencies = {
-            @Dependency(id = "griefprevention", version = "4.0.1")
-        })
+@Plugin(
+    id = "gpapiexample",
+    name = "My GP Addon",
+    version = "1.0.0",
+    description = "The best addon to the greatest protection plugin ever conceived",
+    authors = {"bloodshot"},
+    dependencies = {
+        @Dependency(id = "griefprevention", version = "4.0.1")
+    })
 ```
 
 ### Creating an Instance
