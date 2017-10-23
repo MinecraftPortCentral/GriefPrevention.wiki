@@ -7,9 +7,20 @@ If you are new to Sponge API more information can be found on the [Sponge Docs](
 ## Gradle
 Sponge and Forge developers should be familiar with Gradle and its use in plugin/mod development.
 
-### build.gradle - Dependencies 
-Below is an example of the dependencies block of your build.gradle that targets the GP API v0.8.
+### build.gradle
+Below is an example of the repositories and dependencies block of your build.gradle that targets the GP API v0.8.
 ```java
+repositories {
+    jcenter()
+    maven {
+        name = "Sponge"
+        url = "http://repo.spongepowered.org/maven"
+    }
+    maven {
+        name = "Forge"
+        url = "http://files.minecraftforge.net/maven"
+    }
+}
 dependencies {
     compile('org.spongepowered:spongeapi:5.1.0')
     compile('me.ryanhamshire:griefprevention:1.10.2-4.0.1.451:api')
