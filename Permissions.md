@@ -44,7 +44,6 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.create | Allows to create a basic claim |
 | griefprevention.user.claim.cuboid.basic | Allows to create/resize basic claims in 3D mode |
 | griefprevention.user.claim.cuboid.subdivision | Allows to create/resize subdivisions in 3D mode |
-| griefprevention.user.claim.resize | Allows to resize claims |
 | griefprevention.user.claim.siege.immune | Can't be target of a siege |
 | griefprevention.user.claim.visualize | Allows player to visualize their claims |
 | griefprevention.user.claim.visualize.nearby | Allows player to visualize nearby claims |
