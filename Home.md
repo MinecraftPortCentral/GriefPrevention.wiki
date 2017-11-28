@@ -10,6 +10,6 @@ It works out of the box and fully integrates with your permission plugin, althou
 
 It has an intuitive user interface for modifying flags and for administering claims, which is easy to read and easy to modify.
 
-It will work on both Vanilla and Forge servers (Latest SpongeVanilla/SpongeForge (b1878+))
+It will work on both SpongeVanilla and SpongeForge servers, always use latest Sponge for your respective Minecraft version.
 
 > **Note: PermissionEx is NOT supported as it is a dead plugin.**
