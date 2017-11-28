@@ -1,0 +1,1 @@
+# PAGE MOVED TO https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced-Config-(Options)
