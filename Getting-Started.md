@@ -49,7 +49,7 @@ Claim data can be found inside the folder of the dimension the claim is in, e.g.
 
 By default player data for all worlds combined is found inside the ´GlobalPlayerData´ folder at the root of the GriefGrevention configuration folder. If you set `use-global-storage=false` inside your `global.conf` each dimension will save its player data separately, this will for example change that accrued blocks are per dimension and related to the time spend in that specific dimension.
 
-There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Options).
+There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced-Config-(Options)).
  
 ### Permissions
 
