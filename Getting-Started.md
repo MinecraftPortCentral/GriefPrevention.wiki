@@ -57,7 +57,7 @@ By default player data for all worlds combined is found inside the ´GlobalPlaye
 
 After install GriefPrevention correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `griefprevention.user`. For basic admin setup, use the permission `griefprevention.admin`. 
 
-If you want more fine tuned permissions you can find all permissions [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/bleeding/src/me/ryanhamshire/griefprevention/permission/GPPermissions.java) and for a list of all command permissions & their usage check [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions). 
+If you want more fine tuned permissions you can find all permissions [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/master/src/main/java/me/ryanhamshire/griefprevention/permission/GPPermissions.java) and for a list of all command permissions & their usage check [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions). 
 
 To apply the above permissions in LuckPerms, run the following command
 
