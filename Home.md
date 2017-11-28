@@ -12,4 +12,4 @@ It has an intuitive user interface for modifying flags and for administering cla
 
 It will work on both Vanilla and Forge servers (Latest SpongeVanilla/SpongeForge (b1878+))
 
-Note: PermissionEx is NOT supported as it is a dead plugin.
+> **Note: PermissionEx is NOT supported as it is a dead plugin.**
