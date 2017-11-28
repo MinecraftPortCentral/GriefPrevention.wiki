@@ -2,7 +2,7 @@
 # GriefPrevention
 
 * [**Home**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/)
-* [**Migration to 4.0.0+**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/IMPORTANT-Migration-to-4.0.0-)
+* [**:warning: Migration to 4.0.0+**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/IMPORTANT-Migration-to-4.0.0-)
 
 ### Basics
 * [**Getting Started**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Getting-Started)
