@@ -4,8 +4,8 @@
 
 ### Requirements
 
-* A permissions plugin (We recommend [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274), but others like PermissionsEx might also work)
-* An up-to-date sponge [version](https://www.spongepowered.org/downloads)
+* A permissions plugin (We recommend [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274).
+* An up-to-date sponge [version](https://www.spongepowered.org/downloads).
 
 ### Installation
 
