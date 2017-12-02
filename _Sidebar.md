@@ -14,7 +14,7 @@
 * [**Global Config**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config)
 * [**Debugging**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Debugging)
 * [**Flags**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags)
-* [**Advanced Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced-Config-(Options))
+* [**Advanced Options**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced Options)
 * [**Claiminfo**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claiminfo)
 * [**Trust System**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Trust-System)
 * [**WECUI Visuals**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/WECUI-(Improved-Visuals))
