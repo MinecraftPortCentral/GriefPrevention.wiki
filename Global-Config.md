@@ -39,4 +39,72 @@ GriefPrevention's default config offers extended customization for your server. 
 | protect-item-drops-death-non-pvp | Whether players' dropped on death items are protected in non-pvp worlds. | TRUE |
 | smart-ban | Whether to ban accounts which very likely owned by a banned player. | FALSE |
 
+# Logging
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| admin-activity | Log admin activity. | FALSE |
+| days-stored | How many days to keep logs in storage. | 7 |
+| social-activity | Log social activity. | FALSE |
+| suspicious-activity | Log suspicious activity. | FALSE |
 
+# Message
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| locale | Set the locale to use for GP messages. | "en_US" |
+
+# Migrators
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| classic | Migrates pre 4.0.0 GP claim data to current format. | FALSE |
+| polis | Set to true to enable Polis data migrator. | FALSE |
+| red-protect | Set to true to enable RedProtect data migrator. | FALSE |
+
+
+# Player Data
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| claim-block-system | Determines which claim block system to use for claims. | AREA |
+| migrate-area-rate | The rate to divide each accrued claim blocks total by. | -1 |
+| migrate-volume-rate | The rate to multiply each accrued claim blocks total by. | -1 |
+| reset-accrued-claim-blocks | Resets all playerdata accrued claim blocks to match total cost of claims owned. | FALSE |
+| reset-migrations | Resets all playerdata migration flags to allow for another migration. | FALSE |
+| use-global-storage | Whether player data should be stored globally. | TRUE |
+
+# PvP
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| allow-combat-item-drops | Whether a player can drop items during combat to hide them. | FALSE |
+| combat-timeout | How long combat is considered to continue after the most recent damage. | 15 |
+| protect-fresh-spawns | Whether to make newly spawned players immune until they pick up an item. | TRUE |
+| protect-item-drops-death |Whether player's dropped on death items are protected in pvp worlds. | FALSE |
+| protect-players-in-adminclaims | Whether players may fight in admin-owned land claims. | FALSE |
+| protect-players-in-claims | Whether players may fight in player-owned land claims. | FALSE |
+| protect-players-in-subdivisions | Whether players may fight in subdivisions of admin-owned land claims. | FALSE |
+| protect-players-in-wilderness | Whether players may fight in wilderness. | FALSE |
+| punish-logout | Whether to kill players who log out during PvP combat. | TRUE |
+| rules-enabled | Whether or not pvp anti-grief rules apply. | TRUE |
+
+# Spam
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| allowed-ips | IP addresses which will not be censored. | NULL |
+| autoban-offenders | Whether or not to ban spammers automatically. | FALSE |
+| death-message-cooldown | Cooldown period for death messages (per player) in seconds. | 60 |
+| enable-spam-monitor |Whether or not to monitor for spam. | TRUE |
+| login-cooldown | How long players must wait between logins. Combats login spam. | 60 |
+| monitor-commands | The list of slash commands monitored for spam. | NULL |
+
+# Thread
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| executor-threads | The number of threads to use for GP's executor. | -1 |
+
+# Town
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| auto-nature-restore | Whether survival towns will be automatically restored to nature when auto-deleted. | FALSE |
+| clan-require-town | Requires a town to be owned for MCClans. | TRUE |
+| cleanup-task-interval | The interval in minutes for restoring blocks in an expired town. | 5 |
+| creation-cost | The required amount of funds to create a town. | 0.0 |
+| extend-into-ground-distance | How far below the shoveled block a new claim will reach. | 255 |
+| max-depth | Limit on how deep towns can go. | 0 |
