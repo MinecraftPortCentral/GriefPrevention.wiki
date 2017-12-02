@@ -9,6 +9,21 @@ Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy 
 ## Default Claim Flags
 All default flags can be customized per claim type. Currently, GriefPrevention supports default flags for Admin, Basic, Town and Wilderness. Please check your `global.conf` for a list of each default claim-flag setup.
 
+## Modular Configuration
+GriefPrevention allows for modular enabling. As per default configuration files however, all modules are enabled. Disabling a module will render all flags unusable. Only do it if you do not plan on using GriefPrevention's management of said flag. You can choose to disable the following: 
+* Block-Changes: block-break, block-place
+* Collisions: collide-block, collide-entity
+* Commands: command-execute, command-execute-pvp
+* Movements: enter-claim, exit-claim
+* Entity: entity-damage, entity-riding, entity-spawn, entity-teleport-from, entity-teleport-to
+* Explosions: explosion, explosion-surface
+* Fire-Spread: fire-spread
+* Interacts: interact-block-primary, interact-block-secondary, interact-entity-primary, interact-entity-secondary, interact-inventory, interact-inventory-click, interact-item-primary, interact-item-secondary
+* Item: item-drop, item-pickup, item-spawn, item-use
+* Liquids: liquid-flow
+* Portals: portal-use
+* Projectiles: projectile-impact-block, projectile-impact-entity
+
 # Claims
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
