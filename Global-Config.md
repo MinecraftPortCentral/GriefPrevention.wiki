@@ -1,4 +1,6 @@
 GriefPrevention's default config offers extended customization for your server. Below is a breakdown of all default variables for your convenience. 
+## WARNING!
+Some options can cause irreparable changes to your data. Please ensure that you have read the sub-text found next to the variables in your generated `global.conf` file. Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy plugin. Similarly, MCClans is only needed if you plan on using it's integration across plugins. It is **not**, however, required to use GriefPrevention's _Town_ claims.
 
 # Claims
 | Variable | Description | Default Value |
