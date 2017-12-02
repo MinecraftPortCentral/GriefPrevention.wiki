@@ -6,6 +6,18 @@ Some options can cause irreparable changes to your data. Please ensure that you 
 ## Plugin Dependency
 Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy plugin. Similarly, MCClans is only needed if you plan on using it's integration across plugins. It is **not**, however, required to use GriefPrevention's Town claims.
 
+## Default Claim Flags
+All default flags can be customized per claim type. Currently, GriefPrevention supports default flags for Admin, Basic, Town and Wilderness. Please check your `global.conf` for a list of each default claim-flag setup.
+
+## GriefPrevention Modular Configuration
+GriefPrevention allows for modular enabling. As per default configuration files however, all modules are enabled. You can choose to disable the following: 
+
+# Claims
+| Module |
+| ------------------------------- |
+| accesstrust-commands | The list of slashcommands requiring access trust when in a claim. | NULL |
+
+
 # Claims
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
