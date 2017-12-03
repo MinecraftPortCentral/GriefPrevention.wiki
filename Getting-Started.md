@@ -15,7 +15,7 @@ Now start your server once to generate all configuration files, to check if Grie
 
 ### Configuration
 
-> **NOTE: There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced-Config-(Options)).**
+> **NOTE: There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Advanced-Options).**
 
 All configuration files can be found in a folder called `griefprevention` in your servers config directory.
 
@@ -39,7 +39,7 @@ config/
     └── softMute.txt
 ```
 
-You can change a number of settings in the config file. The file has detailed annotations that should make it clear what each option does. There are three types of configs:
+You can change a number of settings in the [config file](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config). The file has detailed annotations that should make it clear what each option does. There are three types of configs:
 
 * Global
 * Dimension
