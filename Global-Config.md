@@ -10,6 +10,9 @@ Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy 
 ## Default Claim Flags
 All default flags can be customized per claim type. Currently, GriefPrevention supports default flags for Admin, Basic, Town and Wilderness. Please check your `global.conf` for a list of each default claim-flag setup.
 
+## User Claim Flags
+The `global.conf` is also the place where you can list the flags users with `griefprevention.user.claim.flag` will be able to edit. Note, the permission will be checked under the form of `griefprevention.user.flag.[flag]`. For example, setting block-break to true will translate into `griefprevention.user.flag.block-break` being checked as true, therefore allowing the player to edit his claim's block-break flag with `/cf`, `/cfg`, and `/cfp`.
+
 ## Modular Configuration
 GriefPrevention allows for modular enabling. As per default configuration files however, all modules are enabled. Disabling a module will render all flags unusable. Only do it if you do not plan on using GriefPrevention's management of said flag. You can choose to disable the following: 
 * Block-Changes: block-break, block-place
