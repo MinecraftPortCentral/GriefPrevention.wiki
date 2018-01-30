@@ -12,6 +12,7 @@ All default flags can be customized per claim type. Currently, GriefPrevention s
 
 ## User Claim Flags
 The `global.conf` is also the place where you can list the flags users with `griefprevention.user.claim.flag` will be able to edit. Note, the permission will be checked under the form of `griefprevention.user.flag.[flag]`. If you wish to add a new flag to the list, simply follow the format and add it in a new line, and then restart your server (or `/gpreload`).
+
 For example, setting block-break to true will translate into `griefprevention.user.flag.block-break` being checked as true, therefore allowing the player to edit his claim's block-break flag with `/cf`, `/cfg`, and `/cfp`. 
 
 ## Modular Configuration
