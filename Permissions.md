@@ -59,6 +59,7 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefprevention.user.claim.command.flag.group | Allows to use the claimflag for groups command |
 | griefprevention.user.claim.command.flag.reset | Allows to use the claimreset command |
+*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config#user-claim-flags).
 
 # Admin
 | Permission Node | Description |
