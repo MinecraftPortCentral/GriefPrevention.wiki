@@ -3,7 +3,7 @@ There four different types of trust: Accessors, Builders, Containers, and Manage
 ### Arguments
 | Arguments | Description |
 | --------- | ----------- |
-| `<player>`| The player to trust |
+| `<player>`| The player to trust. |
 | `<group>` | The group to trust. Note: If you want to trust everyone, use `public`. |
 
 # Accessors
