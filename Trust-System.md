@@ -1,5 +1,11 @@
 There four different types of trust: Accessors, Builders, Containers, and Managers.
 
+### Arguments
+| Arguments | Description |
+| --------- | ----------- |
+| `<player>`| The player to trust |
+| `<group>` | The group to trust. Note: If you want to trust everyone, use 'public'. |
+
 # Accessors
 **Command**: `/accesstrust <player>|<group>`  
 **Commandalias**: `at`  
