@@ -34,8 +34,8 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.spawn | Allows to use claim spawn |
 | griefprevention.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
 | griefprevention.user.claim.command.transfer | Allows to transfer own claims |
-| griefprevention.user.claim.command.buy-blocks | Allows to buy claimblocks (needs economy plugin) |
-| griefprevention.user.claim.command.sell-blocks | Allows to sell claimblocks (needs economy plugin) |
+| griefprevention.user.claim.command.buy-blocks | Allows to buy claim blocks (needs economy plugin) |
+| griefprevention.user.claim.command.sell-blocks | Allows to sell claim blocks (needs economy plugin) |
 | griefprevention.user.claim.command.list-flags | Allows to list claim flags |
 | griefprevention.user.claim.command.ban-item | Allows to ban items in claims |
 | griefprevention.user.claim.command.unban-item | Allows to unban items in claims |
@@ -99,7 +99,7 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefprevention.admin.claim.resize.basic | Allows to resize basic claims |
 | griefprevention.admin.claim.resize.basic.subdivision | Allows to resize basic claim subdivisions |
 | griefprevention.admin.claim.override.resize |  |
-| griefprevention.admin.claim.override.limit | Allows to ignore claimblock limit |
+| griefprevention.admin.claim.override.limit | Allows to ignore claim block limit |
 | griefprevention.admin.eavesdrop.signs |  |
 | griefprevention.admin.command.unlock-drops |  |
 | griefprevention.admin.no-pvp-immunity |  |
