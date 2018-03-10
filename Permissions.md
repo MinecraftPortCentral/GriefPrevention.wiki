@@ -39,12 +39,10 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.list-flags | Allows to list claim flags |
 | griefprevention.user.claim.command.ban-item | Allows to ban items in claims |
 | griefprevention.user.claim.command.unban-item | Allows to unban items in claims |
-| griefprevention.user.claim.command.siege | Allows to use siege command |
 | griefprevention.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
 | griefprevention.user.claim.create | Allows to create a basic claim |
 | griefprevention.user.claim.cuboid.basic | Allows to create/resize basic claims in 3D mode |
 | griefprevention.user.claim.cuboid.subdivision | Allows to create/resize subdivisions in 3D mode |
-| griefprevention.user.claim.siege.immune | Can't be target of a siege |
 | griefprevention.user.claim.visualize | Allows player to visualize their claims |
 | griefprevention.user.claim.visualize.nearby | Allows player to visualize nearby claims |
 | griefprevention.user.command.info.base | Allows to get information about self |
