@@ -1,0 +1,1 @@
+This is a work in progress page that will cover all claim types in GP - basic, subdivision, towns and admin claims.
