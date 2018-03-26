@@ -9,6 +9,7 @@
 * [**Claim Management**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Management)
 * [**Commands**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands)
 * [**Permissions**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions)
+* [**Claim Types**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Claim-Types)
 
 ### Advanced Usage
 * [**Global Config**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config)
