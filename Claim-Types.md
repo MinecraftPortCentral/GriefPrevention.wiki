@@ -3,6 +3,6 @@ _This is a work in progress page that will cover all claim types in GP - basic, 
 ## Claim Types
 There are four types of claims, admin, town, basic and subdivisions, with each having a 2D and 3D mode. To switch between types use `/adminclaims`, `/townclaims` and `/basicclaims`. To switch to subdivision mode, use `/claimsubdivide`. All three main claim types support direct child claims (subdivisions) - Town, Admin and Basic. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. Towns can also be made by players, and supports the creation of basic claims within town claims. Basic claims are the go-to claim type for players, and can support a player's own management of claim flags.
 
-###Admin Claims
+### Admin Claims
 
 Admin claims are the administrative tool by excellence. They can be overlapped over any claim type to enforce flags. To create an admin claim, the permission `griefprevention.admin.claim.command.admin-mode` is necessary. However, please note that `griefprevention.admin` is recommended - it'll allow the management of the admin typed claims. For more information, visit our [permission](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions) page.
