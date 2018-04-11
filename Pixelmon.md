@@ -63,3 +63,10 @@ This flag allows players to interact with Pixelmon traders.
 * ```/cf entity-spawn pixelmon:any true override```
 
 This flag allows any Pixelmon to spawn in all claims of the type you are in. Only use this flag if you need it.
+
+#### Allow throwing pokemon ball initiate battle. (Optional)
+
+* ```/cf collide-entity pixelmon:occupiedpokeball pixelmon:any true override```
+
+This flag allows any pokemon in your party to commence battle with any pixelmon related entities. Only use this flag if you need it.
+
