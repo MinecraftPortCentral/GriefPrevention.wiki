@@ -22,6 +22,7 @@
 
 ### Modspecifics
 * [**Pixelmon**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Pixelmon)
+* [**Gravestone mod**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Gravestone-mod)
 
 ### Developers
 * [**Using the API**](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/API)
