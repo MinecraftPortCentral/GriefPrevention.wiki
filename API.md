@@ -84,8 +84,8 @@ import me.ryanhamshire.griefprevention.api.claim.ClaimType;
 
 public class MyClaimMaker {
 
-    public static final MyAddon INSTANCE = MyAddon.getInstance();
-    public static final GriefPreventionApi GP_INSTANCE = INSTANCE.getGriefPrevention();
+    private static final MyAddon INSTANCE = MyAddon.getInstance();
+    private static final GriefPreventionApi GP_INSTANCE = INSTANCE.getGriefPrevention();
     
     public static Optional<Claim> createBasicClaim(World world, Vector3i lesserBound, Vector3i greaterBound, UUID owner, boolean cuboid) {
         // Create a ClaimResult by supplying the required data
