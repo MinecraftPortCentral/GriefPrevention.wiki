@@ -41,7 +41,9 @@ Arguments Key: \<required\> [optional]
 * [/claimoptiongroup \<group\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptiongroup-group-option-value)
 * [/claimoptionplayer \<player\> [\<option\> \<value\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#claimoptionplayer-player-option-value)
 
-### Trust
+### Trust  
+
+Note: Use `public` if you want to trust all users.
 
 * [/accesstrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-playergrouppublic)
 * [/permissiontrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergrouppublic)
