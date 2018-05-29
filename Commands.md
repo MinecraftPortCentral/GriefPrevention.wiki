@@ -43,13 +43,13 @@ Arguments Key: \<required\> [optional]
 
 ### Trust
 
-* [/accesstrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
-* [/permissiontrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
-* [/containertrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
-* [/trust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
-* [/trustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
-* [/untrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
-* [/untrustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
+* [/accesstrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-playergrouppublic)
+* [/permissiontrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergrouppublic)
+* [/containertrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergrouppublic)
+* [/trust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergrouppublic)
+* [/trustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergrouppublic)
+* [/untrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergrouppublic)
+* [/untrustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergrouppublic)
 * [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustlist)
 
 ### Admin
