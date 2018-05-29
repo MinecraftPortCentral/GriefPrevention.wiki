@@ -43,13 +43,13 @@ Arguments Key: \<required\> [optional]
 
 ### Trust
 
-* [/accesstrust \<player\> \<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
-* [/permissiontrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
-* [/containertrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
-* [/trust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
-* [/trustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
-* [/untrust \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
-* [/untrustall \<player\>|\<group\>](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
+* [/accesstrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
+* [/permissiontrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
+* [/containertrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
+* [/trust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
+* [/trustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustall-playergroup)
+* [/untrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrust-playergroup)
+* [/untrustall \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#untrustall-playergroup)
 * [/trustlist](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trustlist)
 
 ### Admin
@@ -266,43 +266,43 @@ Gets/Sets options for a player in claim you are standing in.
 ### Trust
 
 ___
-#### `/accesstrust <player> <group>`
+#### `/accesstrust <player>|<group>|public`
 **Aliases**: `at`
 
 Grants a player entry to your claim(s) and use of your bed
-
+Note: `public` is for all users.
 ___
-#### `/permissiontrust <player>|<group>`
+#### `/permissiontrust <player>|<group>|public`
 **Aliases**: `pt`
 
 Grants a player permission to grant their level of permission to others
-
+Note: `public` is for all users.
 ___
-#### `/containertrust <player>|<group>`
+#### `/containertrust <player>|<group>|public`
 **Aliases**: `ct`
 
 Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers
-
+Note: `public` is for all users.
 ___
-#### `/trust <player>|<group>`
+#### `/trust <player>|<group>|public`
 **Aliases**: `t`
 
 Grants a player edit access to your claim(s)
-
+Note: `public` is for all users.
 ___
-#### `/trustall <player>|<group>`
+#### `/trustall <player>|<group>|public`
 **Aliases**: `ta`
 
 Grants player's access to all your claims
-
+Note: `public` is for all users.
 ___
-#### `/untrust <player>|<group>`
+#### `/untrust <player>|<group>|public`
 **Aliases**: `ut`
 
 Revokes a player's access to your claim
 
 ___
-#### `/untrustall <player>|<group>`
+#### `/untrustall <player>|<group>|public`
 **Aliases**: `uta`
 
 Revokes a player's access to all your claims
