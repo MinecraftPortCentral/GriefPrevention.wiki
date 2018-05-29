@@ -43,7 +43,7 @@ Arguments Key: \<required\> [optional]
 
 ### Trust
 
-* [/accesstrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
+* [/accesstrust \<player\>|\<group\>|\public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#accesstrust-player-group)
 * [/permissiontrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#permissiontrust-playergroup)
 * [/containertrust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#containertrust-playergroup)
 * [/trust \<player\>|\<group\>|public](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust-playergroup)
