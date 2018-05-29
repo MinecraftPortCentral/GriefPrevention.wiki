@@ -266,37 +266,32 @@ Gets/Sets options for a player in claim you are standing in.
 
 
 ### Trust
-
+Note: `public` is for all users.
 ___
 #### `/accesstrust <player>|<group>|public`
 **Aliases**: `at`
 
 Grants a player entry to your claim(s) and use of your bed
-Note: `public` is for all users.
 ___
 #### `/permissiontrust <player>|<group>|public`
 **Aliases**: `pt`
 
 Grants a player permission to grant their level of permission to others
-Note: `public` is for all users.
 ___
 #### `/containertrust <player>|<group>|public`
 **Aliases**: `ct`
 
 Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers
-Note: `public` is for all users.
 ___
 #### `/trust <player>|<group>|public`
 **Aliases**: `t`
 
 Grants a player edit access to your claim(s)
-Note: `public` is for all users.
 ___
 #### `/trustall <player>|<group>|public`
 **Aliases**: `ta`
 
 Grants player's access to all your claims
-Note: `public` is for all users.
 ___
 #### `/untrust <player>|<group>|public`
 **Aliases**: `ut`
