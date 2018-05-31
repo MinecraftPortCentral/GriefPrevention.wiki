@@ -30,6 +30,18 @@ GriefPrevention allows for modular enabling. As per default configuration files 
 * Portals: portal-use
 * Projectiles: projectile-impact-block, projectile-impact-entity
 
+# Blacklist
+The blacklist controls events from interacting with items, blocks, or entities on either a per-flag or global basis.
+
+It supports wildcards `?` and `*` where `?` represents a single character and `*` represents zero or more characters.
+For more info you can go to [Apache's wildcard matcher.](https://commons.apache.org/proper/commons-io/javadocs/api-2.5/org/apache/commons/io/FilenameUtils.html#wildcardMatch(java.lang.String,%20java.lang.String))
+
+To add an item into the blacklist simply add the ID between a set of quotation marks.
+
+An example of blocking Stone from being checked by GP is as shown
+
+`block-break=["minecraft:stone"]`
+
 # Claims
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
