@@ -1,5 +1,0 @@
-WHY I CAN EDIT THIS??
-IDK, I CAN TOO.
-
-
-NICE -Chase
