@@ -38,9 +38,9 @@ For more info you can go to [Apache's wildcard matcher.](https://commons.apache.
 
 To add an item into the blacklist simply add the ID between a set of quotation marks.
 
-An example of blocking Stone from being checked by GP is as shown
+An example of how to block items from being checked by GP is as shown
 
-`block-break=["minecraft:stone"]`
+`block-break=["modID:itemID"]`
 
 # Claims
 | Variable | Description | Default Value |
