@@ -117,7 +117,7 @@ Note: This command will not work unless the server has WorldEdit.
 
 ___
 #### `/claimbook [player]`
-Gives a player a manual about claiming land.
+Gives a player a manual about claiming land. **Unimplemented feature**
 
 ___
 #### `/claimfarewell <"message">`
@@ -167,7 +167,7 @@ ___
 #### `/claimlist [<player> [world]]`
 **Aliases**: `claimslist`
 
-List information about a player's claim blocks and claims.
+List information about a player's claims.
 
 ___
 #### `/claiminfo [id]`
@@ -209,7 +209,7 @@ Sets the name of your claim
 
 ___
 #### `/playerinfo <player> <world>|<player>|[<world>]`
-Gets information about a player
+Gets information about a player and their claimblocks
 
 
 ### Flags
