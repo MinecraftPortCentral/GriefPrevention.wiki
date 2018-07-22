@@ -8,3 +8,5 @@ If you wish to use this mod together with GriefPrevention on your server then he
 * ```/cf item-spawn gravestone:gravestone any true override```
 
 Note that this can lead to a form of griefing where people intentionally die inside other player's claims to spam gravestones everywhere.
+
+Note to OpenBlock mod users: Use above commands but replace gravestone:gravestone with openblocks:grave
