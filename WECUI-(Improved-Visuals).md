@@ -9,8 +9,7 @@ In order to use WECUI, the following is required to be installed
 
 OR
 
-* Liteloader Vanilla - [Download](http://www.liteloader.com/download) 
- 
+* Liteloader Vanilla - [Download](http://www.liteloader.com/download)  
 
 * WECUI (LiteLoader version) - [Download](https://minecraft.curseforge.com/projects/worldeditcui)
 
