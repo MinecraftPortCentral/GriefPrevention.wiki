@@ -5,11 +5,7 @@ GriefPrevention now supports WECUI!
 In order to use WECUI, the following is required to be installed  
 
 **Client**
-* Liteloader Forge - [Download](http://jenkins.liteloader.com/job/LiteLoader%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-1.12.2-SNAPSHOT-release.jar)
-
-OR
-
-* Liteloader Vanilla - [Download](http://www.liteloader.com/download)  
+* Liteloader Forge - [Download](http://jenkins.liteloader.com/job/LiteLoader%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-1.12.2-SNAPSHOT-release.jar)   OR  Vanilla - [Download](http://www.liteloader.com/download)  
 
 
 
