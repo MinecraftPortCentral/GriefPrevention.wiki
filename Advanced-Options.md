@@ -17,6 +17,18 @@ Option                                           | Default Value | Description |
 ```griefprevention.claim-expiration-basic```    |   14          | Number of days of inactivity before a basic claim will be deleted.
 ```griefprevention.claim-expiration-town```     |   14           | Number of days of inactivity before a town claim will be deleted.
 ```griefprevention.claim-expiration-subdivision```     |   14           | Number of days of inactivity before a subdivision claim will be deleted.
+```griefprevention.tax-expiration-chest``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
+```griefprevention.tax-expiration-basic``` | 7		| Number of days after not paying taxes before a basic claim will be frozen.
+```griefprevention.tax-expiration-subdivision``` | 7 		| Number of days after not paying taxes before a subdivision claim will be frozen.
+```griefprevention.tax-expiration-town``` | 7 		| Number of days after not paying taxes before a town claim will be frozen.
+```griefprevention.tax-expiration-basic-days-keep``` | 7 		| Number of days to keep a basic claim after frozen and before being deleted 
+```griefprevention.tax-expiration-subdivision-days-keep``` | 7 		| Number of days to keep a subdivision claim after frozen and before being deleted 
+```griefprevention.tax-expiration-town-days-keep``` | 7 		| Number of days to keep a town claim after frozen and before being deleted 
+```griefprevention.tax-rate-basic``` | 1.0 | Tax is calculated by the number of claimblocks in the basic claim. ```Number of claimblocks * tax-rate```
+```griefprevention.tax-rate-subdivision``` | 1.0 | Tax is calculated by the number of claimblocks in a subdivided claim. ```Number of claimblocks * tax-rate```
+```griefprevention.tax-rate-town``` | 0.5 | Tax is calculated by the number of claimblocks in a town claim. ```Number of claimblocks * tax-rate```
+```griefprevention.tax-rate-town-basic``` | 0.5 | Tax is calculated by the number of claimblocks in a basic claim in a town claim. ```Number of claimblocks * tax-rate```
+```griefprevention.tax-rate-town-subdivision``` | 0.5 | Tax is calculated by the number of claimblocks in a subvisdion in a town claim. ```Number of claimblocks * tax-rate```
 ```griefprevention.min-claim-level```<br>```griefprevention.max-claim-level```    |   0/255          | The minimum/maximum level that a claim can be created in.
 ```griefprevention.min-claim-size-basic-x```<br>```griefprevention.max-claim-size-basic-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
 ```griefprevention.min-claim-size-basic-y```<br>```griefprevention.max-claim-size-basic-y```    |   5/256          | The min/max size in blocks that the y-axis can be.
