@@ -6,7 +6,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 The recommended permission plugin is [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274)
 
 ### IMPORTANT
-DO NOT give yourself ```*``` or ```griefprevention.*``` or it will break GP functionality.
+- **DO NOT give yourself ```*``` or ```griefprevention.*``` or it will break GP functionality.**
 
 Admins should only have ```griefprevention.admin``` and ```griefprevention.user```
 
