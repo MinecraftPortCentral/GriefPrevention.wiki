@@ -330,12 +330,6 @@ ___
 Switches the shovel tool to administrative claims mode
 
 ___
-#### `/adminclaimlist [world]`
-**Aliases**: `adminclaimslist`, `claimadminlist`
-
-List all administrative claims
-
-___
 #### `/deleteclaim`
 **Aliases**: `dc`
 
