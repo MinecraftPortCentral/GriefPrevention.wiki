@@ -59,7 +59,6 @@ Note: Use `public` if you want to trust all users.
 * [/adjustbonusclaimblocks \<player\> \<amount\> [world]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adjustbonusclaimblocks-player-amount-world)
 * [/setaccruedclaimblocks \<player\> \<amount\> [\<world\>]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#setaccruedclaimblocks-player-amount-world)
 * [/adminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaims)
-* [/adminclaimlist [world]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#adminclaimlist-world)
 * [/deleteclaim](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteclaim)
 * [/deleteallclaims [player]](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deleteallclaims-player)
 * [/deletealladminclaims](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#deletealladminclaims)
