@@ -4,12 +4,12 @@
 
 ### Requirements
 
-* A permissions plugin (We recommend [LuckPerms](https://forums.spongepowered.org/t/luckperms-an-advanced-permissions-system/14274)).
+* A permissions plugin (We recommend [LuckPerms](https://luckperms.github.io/)).
 * An up-to-date sponge [version](https://www.spongepowered.org/downloads).
 
 ### Installation
 
-Grab the latest GriefPrevention jar from our [official download page](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your sever's mods folder.
+Grab the latest GriefPrevention jar from our [official download page](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/) or [Ore](https://ore.spongepowered.org/blood/GriefPrevention/versions). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your sever's mods folder.
 
 Now start your server once to generate all configuration files, to check if GriefPrevention was loaded sucessfully you can type `/sponge plugins`. Next shut down your server and start configuring your server.
 
@@ -57,7 +57,7 @@ By default player data for all worlds combined is found inside the ´GlobalPlaye
 
 After install GriefPrevention correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `griefprevention.user`. For basic admin setup, use the permission `griefprevention.admin`. 
 
-If you want more fine tuned permissions you can find all permissions [here](https://github.com/MinecraftPortCentral/GriefPrevention/blob/master/src/main/java/me/ryanhamshire/griefprevention/permission/GPPermissions.java) and for a list of all command permissions & their usage check [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions). 
+If you want more fine tuned permissions you can find all permissions [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Permissions) and for a list of all command permissions & their usage check [here](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions). 
 
 To apply the above permissions in LuckPerms, run the following command
 
