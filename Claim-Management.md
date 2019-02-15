@@ -30,4 +30,4 @@ There are also commands to change the claim name, greeting, and farewell.
 
 ## Allowing other players to access your claim
 
-You can give other players access to your basic claim using the [trust commands](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands-Usage-&-Permissions#trust-1), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
+You can give other players access to your basic claim using the [trust commands](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Commands#trust), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
