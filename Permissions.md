@@ -15,33 +15,6 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 # Claims
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.claim.command.abandon | Allows to abandon claims |
-| griefprevention.user.claim.command.abandon-all | Allows to abandon all claims |
-| griefprevention.user.claim.command.abandon-top-level | Allows to abandon a claim and all its subdivisions |
-| griefprevention.user.claim.command.buy | Allows to buy a claim |
-| griefprevention.user.claim.command.sell | Allows to sell a claim |
-| griefprevention.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
-| griefprevention.user.claim.command.list | Allows to list player claims |
-| griefprevention.user.claim.command.basic-mode | Allows to use basic claim shovel mode |
-| griefprevention.user.claim.command.give.book | Allows players to get a manual about claiming |
-| griefprevention.user.claim.command.give.pet | Allows a player to give away a pet they tamed |
-| griefprevention.user.claim.command.info.others | Allows to get information about others claims |
-| griefprevention.user.claim.command.info.base | Allows to get information about claims |
-| griefprevention.user.claim.command.info.teleport.others | Allows a user to use the teleport feature in claiminfo on other claims |
-| griefprevention.user.claim.command.info.teleport.base | Allows a user to use the teleport feature in claiminfo |
-| griefprevention.user.claim.command.name | Allows to set a claimname |
-| griefprevention.user.claim.command.farewell | Allows to set a claim farewell |
-| griefprevention.user.claim.command.greeting | Allows to set a claim greeting |
-| griefprevention.user.claim.command.set-spawn | Allows to set claim spawn |
-| griefprevention.user.claim.command.spawn | Allows to use claim spawn |
-| griefprevention.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
-| griefprevention.user.claim.command.transfer | Allows to transfer own claims |
-| griefprevention.user.claim.command.buy-blocks | Allows to buy claim blocks (needs economy plugin) |
-| griefprevention.user.claim.command.sell-blocks | Allows to sell claim blocks (needs economy plugin) |
-| griefprevention.user.claim.command.list-flags | Allows to list claim flags |
-| griefprevention.user.claim.command.ban-item | Allows to ban items in claims |
-| griefprevention.user.claim.command.unban-item | Allows to unban items in claims |
-| griefprevention.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
 | griefprevention.user.claim.create | Allows to create a basic claim |
 | griefprevention.user.claim.cuboid.basic | Allows to create/resize basic claims in 3D mode |
 | griefprevention.user.claim.cuboid.subdivision | Allows to create/resize subdivisions in 3D mode |
@@ -49,6 +22,33 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.visualize.nearby | Allows player to visualize nearby claims |
 | griefprevention.user.command.info.base | Allows to get information about self |
 | griefprevention.user.command.info.others | Allows to get information about another player |
+| griefprevention.user.claim.command.abandon | Allows to abandon claims |
+| griefprevention.user.claim.command.abandon-all | Allows to abandon all claims |
+| griefprevention.user.claim.command.abandon-top-level | Allows to abandon a claim and all its subdivisions |
+| griefprevention.user.claim.command.ban-item | Allows to ban items in claims |
+| griefprevention.user.claim.command.basic-mode | Allows to use basic claim shovel mode |
+| griefprevention.user.claim.command.buy | Allows to buy a claim (Requires economy plugin) |
+| griefprevention.user.claim.command.buy-blocks | Allows to buy claim blocks (Requires economy plugin) |
+| griefprevention.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
+| griefprevention.user.claim.command.farewell | Allows to set a claim farewell |
+| griefprevention.user.claim.command.give.book | Allows players to get a manual about claiming (Not currently implemented) |
+| griefprevention.user.claim.command.give.pet | Allows a player to give away a pet they tamed |
+| griefprevention.user.claim.command.greeting | Allows to set a claim greeting |
+| griefprevention.user.claim.command.info.base | Allows to get information about claims |
+| griefprevention.user.claim.command.info.others | Allows to get information about others claims |
+| griefprevention.user.claim.command.info.teleport.base | Allows a user to use the teleport feature in claiminfo |
+| griefprevention.user.claim.command.info.teleport.others | Allows a user to use the teleport feature in claiminfo on other claims |
+| griefprevention.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
+| griefprevention.user.claim.command.list | Allows to list player claims |
+| griefprevention.user.claim.command.list-flags | Allows to list claim flags |
+| griefprevention.user.claim.command.name | Allows to set a claimname |
+| griefprevention.user.claim.command.sell | Allows to sell a claim (Requires economy plugin) |
+| griefprevention.user.claim.command.sell-blocks | Allows to sell claim blocks (Requires economy plugin) |
+| griefprevention.user.claim.command.set-spawn | Allows to set claim spawn |
+| griefprevention.user.claim.command.spawn | Allows to use claim spawn |
+| griefprevention.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
+| griefprevention.user.claim.command.transfer | Allows to transfer own claims |
+| griefprevention.user.claim.command.unban-item | Allows to unban items in claims |
 
 # Flags
 | Permission Node | Description |
