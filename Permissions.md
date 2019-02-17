@@ -18,6 +18,8 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.abandon | Allows to abandon claims |
 | griefprevention.user.claim.command.abandon-all | Allows to abandon all claims |
 | griefprevention.user.claim.command.abandon-top-level | Allows to abandon a claim and all its subdivisions |
+| griefprevention.user.claim.command.buy | Allows to buy a claim |
+| griefprevention.user.claim.command.sell | Allows to sell a claim |
 | griefprevention.user.claim.command.cuboid | Allows to toggle cuboid claims mode |
 | griefprevention.user.claim.command.list | Allows to list player claims |
 | griefprevention.user.claim.command.basic-mode | Allows to use basic claim shovel mode |
