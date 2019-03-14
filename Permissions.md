@@ -15,13 +15,6 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 # Claims
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.claim.create | Allows to create a basic claim |
-| griefprevention.user.claim.cuboid.basic | Allows to create/resize basic claims in 3D mode |
-| griefprevention.user.claim.cuboid.subdivision | Allows to create/resize subdivisions in 3D mode |
-| griefprevention.user.claim.visualize | Allows player to visualize their claims |
-| griefprevention.user.claim.visualize.nearby | Allows player to visualize nearby claims |
-| griefprevention.user.command.info.base | Allows to get information about self |
-| griefprevention.user.command.info.others | Allows to get information about another player |
 | griefprevention.user.claim.command.abandon | Allows to abandon claims |
 | griefprevention.user.claim.command.abandon-all | Allows to abandon all claims |
 | griefprevention.user.claim.command.abandon-top-level | Allows to abandon a claim and all its subdivisions |
@@ -49,16 +42,23 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
 | griefprevention.user.claim.command.transfer | Allows to transfer own claims |
 | griefprevention.user.claim.command.unban-item | Allows to unban items in claims |
+| griefprevention.user.claim.create | Allows to create a basic claim |
+| griefprevention.user.claim.cuboid.basic | Allows to create/resize basic claims in 3D mode |
+| griefprevention.user.claim.cuboid.subdivision | Allows to create/resize subdivisions in 3D mode |
+| griefprevention.user.claim.visualize | Allows player to visualize their claims |
+| griefprevention.user.claim.visualize.nearby | Allows player to visualize nearby claims |
+| griefprevention.user.command.info.base | Allows to get information about self |
+| griefprevention.user.command.info.others | Allows to get information about another player |
 
 # Flags
 | Permission Node | Description |
 | --------- | ----------- |
-| griefprevention.user.claim.flag | Allows player to edit user-claim-flags in their own claim |
 | griefprevention.user.claim.command.flag.base | Allows to use the claimflag command |
 | griefprevention.user.claim.command.flag.debug | Allows to toggle claim flag debug mode  |
-| griefprevention.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefprevention.user.claim.command.flag.group | Allows to use the claimflag for groups command |
+| griefprevention.user.claim.command.flag.player | Allows to use the claimflag for players command |
 | griefprevention.user.claim.command.flag.reset | Allows to use the claimreset command |
+| griefprevention.user.claim.flag | Allows player to edit user-claim-flags in their own claim |
 
 _*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Global-Config#user-claim-flags)._
 
@@ -68,40 +68,41 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefprevention.admin.claim.command.adjust-claim-blocks | Allows to edit amount of bonus claim blocks |
 | griefprevention.admin.claim.command.admin-mode | Allows to use admin claim shovel mode |
 | griefprevention.admin.claim.command.clear |  |
-| griefprevention.admin.claim.command.permission-group | Allows to use the claim command for group permissions |
-| griefprevention.admin.claim.command.permission-player | Allows to use the claim command for player permissions |
 | griefprevention.admin.claim.command.debug |  |
 | griefprevention.admin.claim.command.delete.base | Allows to use the deleteclaim command  |
 | griefprevention.admin.claim.command.delete.basic | Allows to delete basic claims |
 | griefprevention.admin.claim.command.delete.admin | Allows to delete admin claims |
 | griefprevention.admin.claim.command.delete-claims | Allows to delete all of another player's claims |
-| griefprevention.admin.command.delete-admin-claims | Allows to delete all admin claims |
-| griefprevention.admin.claim.command.list.admin | Allows to list admin claims |
-| griefprevention.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
-| griefprevention.admin.command.restore-nature.base |  |
-| griefprevention.admin.command.restore-nature.aggressive |  |
-| griefprevention.admin.command.restore-nature.fill |  |
-| griefprevention.admin.command.reload | Allows to reload GP |
-| griefprevention.admin.claim.set-admin-flags | Allows to edit flags in an admin claim |
-| griefprevention.admin.claim.list.basic | Allows to list all basic claims |
-| griefprevention.admin.claim.flag | Allows to edit any flag |
-| griefprevention.admin.flag-defaults | Allows to edit flag defaults |
-| griefprevention.admin.flag-overrides | Allows to edit flag overrides |
-| griefprevention.admin.claim.wilderness | Allows to edit wilderness claims |
-| griefprevention.admin.claim.manage.options | Allows to set flags for players and groups |
 | griefprevention.admin.claim.command.ignore.base | Allows to use the ignore claims command |
 | griefprevention.admin.claim.command.ignore.basic | Allows to ignore basic claim flags |
 | griefprevention.admin.claim.command.ignore.admin | Allows to ignore admin claim flags |
 | griefprevention.admin.claim.command.ignore.wilderness | Allows to ignore wilderness claim flags |
+| griefprevention.admin.claim.command.list.admin | Allows to list admin claims |
+| griefprevention.admin.claim.command.permission-group | Allows to use the claim command for group permissions |
+| griefprevention.admin.claim.command.permission-player | Allows to use the claim command for player permissions |
 | griefprevention.admin.claim.cuboid |  |
+| griefprevention.admin.claim.flag | Allows to edit any flag |
+| griefprevention.admin.claim.list.basic | Allows to list all basic claims |
+| griefprevention.admin.claim.manage.options | Allows to set flags for players and groups |
+| griefprevention.admin.claim.override.limit | Allows to ignore claim block limit |
+| griefprevention.admin.claim.override.resize |  |
 | griefprevention.admin.claim.resize.admin | Allows to resize admin claims |
 | griefprevention.admin.claim.resize.admin.subdivision | Allows to resize admin claim subdivisions |
 | griefprevention.admin.claim.resize.basic | Allows to resize basic claims |
 | griefprevention.admin.claim.resize.basic.subdivision | Allows to resize basic claim subdivisions |
-| griefprevention.admin.claim.override.resize |  |
-| griefprevention.admin.claim.override.limit | Allows to ignore claim block limit |
-| griefprevention.admin.eavesdrop.signs |  |
+| griefprevention.admin.claim.set-admin-flags | Allows to edit flags in an admin claim |
+| griefprevention.admin.claim.wilderness | Allows to edit wilderness claims |
+| griefprevention.admin.command.delete-admin-claims | Allows to delete all admin claims |
+| griefprevention.admin.command.reload | Allows to reload GP |
+| griefprevention.admin.command.restore-nature.base |  |
+| griefprevention.admin.command.restore-nature.aggressive |  |
+| griefprevention.admin.command.restore-nature.fill |  |
+| griefprevention.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
 | griefprevention.admin.command.unlock-drops |  |
+| griefprevention.admin.eavesdrop.signs |  |
+| griefprevention.admin.flag-defaults | Allows to edit flag defaults |
+| griefprevention.admin.flag-overrides | Allows to edit flag overrides |
+| griefprevention.admin.ignore.border-check | Allows to ignore border block radius |
 | griefprevention.admin.no-pvp-immunity |  |
 
 # Chat
@@ -111,11 +112,11 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefprevention.user.chat.command.unignore | Allows to unignore players |
 | griefprevention.admin.chat.command.list | Allows to list ignored players |
 | griefprevention.admin.chat.command.separate | Allows to seperate players |
-| griefprevention.admin.chat.command.unseparate | Allows to unseperate players |
 | griefprevention.admin.chat.command.softmute | Allows to softmute players |
+| griefprevention.admin.chat.command.unseparate | Allows to unseperate players |
+| griefprevention.admin.chat.eavesdrop | Player can see softmuted messages |
 | griefprevention.admin.chat.not-ignorable | Player can't be ignored |
 | griefprevention.admin.chat.spam-override | Player isn't affected by spam filter |
-| griefprevention.admin.chat.eavesdrop | Player can see softmuted messages |
 
 # Misc
 | Permission Node | Description |
@@ -126,8 +127,8 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | Permission Node | Description |
 | --------- | ----------- |
 | griefprevention.user.claim.command.trust.access | Allows to add accessors |
-| griefprevention.user.claim.command.trust.container | Allows to add containers |
 | griefprevention.user.claim.command.trust.build | Allows to add builders |
-| griefprevention.user.claim.command.trust.permission | Allows to add managers |
+| griefprevention.user.claim.command.trust.container | Allows to add containers |
 | griefprevention.user.claim.command.trust.list | Allows to list trusted players |
+| griefprevention.user.claim.command.trust.permission | Allows to add managers |
 | griefprevention.user.claim.command.trust.remove | Allows to untrust players |
