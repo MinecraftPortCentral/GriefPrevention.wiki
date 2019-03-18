@@ -33,7 +33,7 @@ ___
 #### `/claimflagdebug`
 **Aliases**: `cfd`
 
-Toggles claim flag debug mode
+Toggles claim flag debug mode. Used to test flags in claims as a user with no permissions.
 
 ___
 #### `/claimflag [<flag> [<source>] <target> <value> [context] [reason]]`
