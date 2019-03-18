@@ -1,7 +1,11 @@
 # Flags
-Flags allow for very specific control of actions by Players or Groups both inside and outside of claims.
+Flags allow for very specific control of actions by Players or Groups both inside and outside of claims.  
 Default Flags can be overridden or per claim specific Flags can be used.
+
 Using `/cf` Provides you a UI to edit the default flags for the claim you are in.
+
+Flags do not apply to the owner of a claim, this includes Admins in Wilderness or Admin claims.  
+Use overrides if you want to force flags on all users in a claim type. Setting an override in the wilderness affects all claim types.
 ## Index
 * [Commands](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#commands)
   * [Arguments](https://github.com/MinecraftPortCentral/GriefPrevention/wiki/Flags#arguments)
