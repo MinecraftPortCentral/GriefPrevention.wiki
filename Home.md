@@ -2,7 +2,7 @@
 *For SpongePowered servers. Based on, but different from the Bukkit version of the same name.*
 
 * [Sponge Forums](https://forums.spongepowered.org/t/griefprevention-official-thread-1-8-9-1-10-2-1-11/1123)  
-* [Official Downloads](https://files.minecraftforge.net/maven/me/ryanhamshire/griefprevention/)  
+* [Official Downloads](https://ore.spongepowered.org/blood/GriefPrevention/versions)  
 * [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefPrevention related talk.
 
 A definitive all-in-one solution for protecting your servers and worlds against griefers, trolls, bullies or malicious players.
