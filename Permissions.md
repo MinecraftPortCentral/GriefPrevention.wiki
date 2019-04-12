@@ -35,6 +35,9 @@ If you alter any admin permissions while in-game, make sure you run /gpreload as
 | griefprevention.user.claim.command.list | Allows to list player claims |
 | griefprevention.user.claim.command.list-flags | Allows to list claim flags |
 | griefprevention.user.claim.command.name | Allows to set a claimname |
+| griefprevention.user.claim.command.option.base | Allows to use the claimoption command |
+| griefprevention.user.claim.command.option.group.admin | Allows to set options in Admin claims |
+| griefprevention.user.claim.command.option.group.basic | Allows to set options in Basic claims |
 | griefprevention.user.claim.command.sell | Allows to sell a claim (Requires economy plugin) |
 | griefprevention.user.claim.command.sell-blocks | Allows to sell claim blocks (Requires economy plugin) |
 | griefprevention.user.claim.command.set-spawn | Allows to set claim spawn |
