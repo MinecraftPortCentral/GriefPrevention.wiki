@@ -1,5 +1,13 @@
 Options are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.
 
+Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
+
+## Examples for different permission plugins
+
+### LuckPerms
+
+`/lp user/group <user|group> meta set <option> <value> [server] [world]`
+
 ## Options Overview
 
 Option                                           | Default Value | Description | 
@@ -39,11 +47,3 @@ Option                                           | Default Value | Description |
 ```griefprevention.max-claim-size-subdivision-x```    |   1000          | The max size in blocks that the x-axis can be.
 ```griefprevention.max-claim-size-subdivision-y```    |   256          | The max size in blocks that the y-axis can be.
 ```griefprevention.max-claim-size-subdivision-z```    |   1000          | The max size in blocks that the z-axis can be.
-
-Note: Options are only set once during server startup. If you change it after startup you MUST run /gpreload for changes to work.
-
-## Examples for different permission plugins
-
-### LuckPerms
-
-`/lp user/group <user|group> meta set <option> <value> [server] [world]`
