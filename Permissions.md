@@ -8,7 +8,7 @@ The recommended permission plugin is [LuckPerms](https://forums.spongepowered.or
 ### IMPORTANT
 - **DO NOT give yourself ```*``` or ```griefprevention.*``` or it will break GP functionality.**
 
-Admins should only have ```griefprevention.admin``` and ```griefprevention.user```
+Admins should only have ```griefprevention.admin.*``` and ```griefprevention.user.*```
 
 If you alter any admin permissions while in-game, make sure you run /gpreload as GP caches various permissions for performance gains.
 
