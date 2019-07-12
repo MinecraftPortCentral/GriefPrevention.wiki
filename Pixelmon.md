@@ -71,3 +71,26 @@ This flag allows any Pixelmon to spawn in all claims of the type you are in. Onl
 
 This flag allows any pokemon in your party to commence battle with any pixelmon related entities. Only use this flag if you need it.
 
+## Build 689 Recommended Flags
+These flags have been tested with GP 689 and SpongeForge 3616, running Pixelmon Reforged 7.0.5. If you are experiencing any issues related to these, please first attempt all of them on a clean setup before submitting a support request to our Discord with your **debug command output**.
+
+### Pixelmon Rods
+These prevent the players from interacting with fishing rods of all types.
+* ```/claimflag interact-item-secondary minecraft:player minecraft:fishing_rod false```
+* ```/claimflag interact-item-secondary minecraft:player pixelmon:old_rod false```
+* ```/claimflag interact-item-secondary minecraft:player pixelmon:good_rod false```
+* ```/claimflag interact-item-secondary minecraft:player pixelmon:super_rod false```
+
+### Entity Spawning
+These will prevent the mentioned entity from spawning. Please read carefully before applying. In Pixelmon, rods can move NPCs, Pokémon and Ranch-Blocked Pokémon, which means admin regions will likely want all fishing off. Remember to use debug record commands to block a specific fishing rod interaction.
+* ```/claimflag entity-spawn minecraft:player minecraft:fishinghook false```
+* ```/claimflag entity-spawn minecraft:player pixelmon:hook false```
+
+### Pokégifts
+If First-Come-First-Serve is on in your Pixelmon hocon, you will want players to be able to break Pokégift blocks so that it cannot be claimed again by another player. This is useful for player and admin claims.
+* ```/cf block-break minecraft:player pixelmon:poke_gift true```
+* ```/cf block-break minecraft:player pixelmon:beast_chest.1 true```
+* ```/cf block-break minecraft:player pixelmon:poke_chest.1 true```
+
+### Recommended 
+If you are running a Pixelmon server whose admin claims have Healers, Trading Machines or PCs, it is much easier to set `secondary-block-interact` to true as a default for all admin claims.
